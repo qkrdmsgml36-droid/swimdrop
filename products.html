@@ -114,6 +114,8 @@ footer{text-align:center;color:#80949f;font-size:11px;padding:20px;line-height:1
 let allProducts=[];
 let brands=[];
 let currentBrand='전체';
+let shown=48;
+const PAGE=48;
 
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({
   '&':'&amp;','<':'&lt;','>':'&gt;',
@@ -143,13 +145,13 @@ function paintChips(){
   }).join('');
 }
 
-function setBrand(name){currentBrand=name;render()}
+function setBrand(name){currentBrand=name;shown=PAGE;render()}
 
 function render(){
   const keyword=document.getElementById('search').value.toLowerCase();
   const sort=document.getElementById('sort').value;
 
-  let list=allProducts.filter(p=>
+  const list=allProducts.filter(p=>
     (currentBrand==='전체'||p.brand===currentBrand)&&
     String(p.name||'').toLowerCase().includes(keyword)
   );
@@ -158,10 +160,12 @@ function render(){
   if(sort==='high')list.sort((a,b)=>Number(b.price)-Number(a.price));
 
   document.getElementById('count').textContent=
-    `상품 ${list.length}개`;
+    `상품 ${list.length}개`+(list.length>shown?` · ${shown}개 보는 중`:'');
 
-  document.getElementById('products').innerHTML=list.length
-    ?list.map(p=>{
+  const visible=list.slice(0,shown);
+
+  document.getElementById('products').innerHTML=visible.length
+    ?visible.map(p=>{
       const safeUrl=/^https:\/\//i.test(String(p.url||''))
         ?esc(p.url):'';
       const image=/^https:\/\/[^ ]+$/i.test(String(p.image||''))
@@ -186,8 +190,14 @@ function render(){
           </a>`:'<span class="btn" style="background:#c9d5db">링크 없음</span>'}
         </div>
       </article>`;
-    }).join('')
+    }).join('')+(list.length>shown
+      ?`<div style="grid-column:1/-1;text-align:center;padding:10px 0 4px">
+          <button id="more" style="border:0;background:#e8f1f3;color:#234e5b;border-radius:12px;padding:13px 22px;font-size:13px;font-weight:750;cursor:pointer">더 보기 (${list.length-shown})
+          </button></div>`:'')
     :'<div class="empty">검색 결과가 없어요.</div>';
+
+  const more=document.getElementById('more');
+  if(more)more.onclick=()=>{shown+=PAGE;render()};
 }
 
 async function loadProducts(){
@@ -224,8 +234,8 @@ async function loadProducts(){
   }
 }
 
-document.getElementById('search').addEventListener('input',render);
-document.getElementById('sort').addEventListener('change',render);
+document.getElementById('search').addEventListener('input',()=>{shown=PAGE;render()});
+document.getElementById('sort').addEventListener('change',()=>{shown=PAGE;render()});
 loadProducts();
 </script>
 </body>

@@ -445,10 +445,11 @@ async function loadPrevious() {
     const data = JSON.parse(raw);
     return {
       products: Array.isArray(data.products) ? data.products : [],
+      brands: Array.isArray(data.brands) ? data.brands : [],
       updatedAt: data.updatedAt || null,
     };
   } catch {
-    return { products: [], updatedAt: null };
+    return { products: [], brands: [], updatedAt: null };
   }
 }
 
@@ -461,9 +462,10 @@ async function main() {
   const firstSeen = new Map(
     previous.products.map(item => [item.id, item.firstSeenAt || null]),
   );
-  const brandsWithHistory = new Set(
-    previous.products.map(item => item.brand),
+  const previousBrands = new Map(
+    previous.brands.map(brand => [brand.name, brand]),
   );
+  const startedAt = new Date().toISOString();
 
   const collected = [];
   const statuses = [];
@@ -487,6 +489,8 @@ async function main() {
         source: brand.source,
         status: items.length > 0 ? 'live' : 'empty',
         count: items.length,
+        // 이 브랜드를 처음 수집한 시각. 이보다 뒤에 처음 보인 상품만 "신상"으로 표시한다.
+        baselineAt: previousBrands.get(brand.name)?.baselineAt || startedAt,
         message:
           items.length > 0
             ? `${items.length}개 상품 자동 수집`
@@ -509,6 +513,7 @@ async function main() {
         source: brand.source,
         status: fallback.length ? 'stale' : 'error',
         count: fallback.length,
+        baselineAt: previousBrands.get(brand.name)?.baselineAt || startedAt,
         message: fallback.length
           ? `이번 수집 실패 — 지난 데이터 유지 (${error.message})`
           : `수집 실패 (${error.message})`,
@@ -519,6 +524,9 @@ async function main() {
   const now = Date.now();
   const seen = new Set();
   const products = [];
+  const baselineByBrand = new Map(
+    statuses.map(brand => [brand.name, brand.baselineAt]),
+  );
 
   for (const item of collected) {
     if (seen.has(item.id)) continue;
@@ -531,10 +539,10 @@ async function main() {
     if (item.createdAt) {
       isNew = (now - Date.parse(item.createdAt)) / 86400000 <= NEW_DAYS;
     } else {
-      // 생성일을 알 수 없는 브랜드는 '처음 수집한 날'을 기준으로 본다.
-      // 그 브랜드를 처음 수집한 날에는 기존 상품이 모두 신상으로 보이지 않게 한다.
+      // 생성일을 알 수 없는 브랜드는 '그 브랜드를 처음 수집한 뒤에 새로 나타난 상품'만 신상으로 본다.
+      const baseline = Date.parse(baselineByBrand.get(item.brand) || startedAt);
       isNew =
-        brandsWithHistory.has(item.brand) &&
+        Date.parse(firstSeenAt) > baseline + 60000 &&
         (now - Date.parse(firstSeenAt)) / 86400000 <= NEW_DAYS;
     }
 

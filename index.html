@@ -11,13 +11,13 @@ const save=()=>localStorage.setItem(KEY,JSON.stringify(state));
 
 function guessCategory(name){
   const n=String(name||'');
-  if(/수모|스윔캡|cap/i.test(n))return '수모';
+  if(/수모|스윔캡|swim ?cap/i.test(n))return '수모';
   if(/수경|고글|goggle/i.test(n))return '수경';
-  if(/오리발|핀|fin/i.test(n))return '오리발';
-  if(/가방|백|bag|tote|파우치/i.test(n))return '가방';
+  if(/오리발|오리핀|fins?\b/i.test(n))return '오리발';
   if(/타월|수건|towel/i.test(n))return '타월';
-  if(/남성|men|보이|boy|주니어/i.test(n))return '남성·주니어';
-  if(/래쉬가드|워터셔츠|rash/i.test(n))return '래쉬가드';
+  if(/가방|백팩|파우치|케이스|tote|\bbag\b|드라잉?백|슬링/i.test(n))return '가방';
+  if(/래쉬가드|워터셔츠|rash ?guard/i.test(n))return '래쉬가드';
+  if(/남성|men'?s|보이|boy|주니어|키즈|little ?kids/i.test(n))return '남성·주니어';
   return '여성 수영복';
 }
 const iconOf=cat=>cat==='수모'?'🧢':cat==='수경'?'🥽':cat==='가방'?'👜':cat==='타월'?'🧺':cat==='오리발'?'🦶':cat==='남성·주니어'?'🩳':cat==='래쉬가드'?'👕':'🩱';
@@ -33,8 +33,8 @@ function statusOf(p){
   if(p.status)return p.status;
   if(p.isNew)return '신상';
   if(p.available===false)return '품절';
-  if(p.available===null||p.available===undefined)return '판매중';
-  return '판매중';
+  if(p.available===true)return '판매중';
+  return '공식몰 확인';
 }
 function allBrands(){
   const names=brandInfo.map(b=>b.name);
