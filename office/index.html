@@ -125,11 +125,10 @@
   .tabs-outer{
     position:sticky; top:0; z-index:20;
     margin:14px -16px 4px; padding:10px 16px;
-    background:linear-gradient(180deg,rgba(251,247,241,.97),rgba(251,247,241,.84));
-    -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px);
+    background:linear-gradient(180deg,#FBF7F1 0%,#FBF7F1 82%,rgba(251,247,241,.92) 100%);
     border-bottom:1px solid rgba(240,234,224,.9);
   }
-  .tabs{display:flex; gap:7px; overflow-x:auto; scrollbar-width:none; -ms-overflow-style:none;}
+  .tabs{display:flex; gap:7px; overflow-x:auto; padding:3px 0 9px; margin:-3px 0 -9px; scrollbar-width:none; -ms-overflow-style:none;}
   .tabs::-webkit-scrollbar{display:none;}
   .tab{
     flex:0 0 auto; font-family:inherit; font-size:13.5px; font-weight:750;
@@ -139,8 +138,8 @@
   }
   .tab:active{transform:scale(.97);}
   .tab[aria-selected="true"]{
-    background:linear-gradient(135deg,#508EF7,#3B82F6); border-color:#3B82F6; color:#fff;
-    box-shadow:0 8px 18px -8px rgba(59,130,246,.85);
+    background:linear-gradient(135deg,#5A96F8,#3B82F6); border-color:#3B82F6; color:#fff;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.35);
   }
   .tab .n{font-size:11.5px; opacity:.72; margin-left:3px;}
 
