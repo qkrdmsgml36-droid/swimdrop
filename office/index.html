@@ -46,12 +46,12 @@
   .ic{width:27px; height:27px; display:block;}
 
   /* 컬러 토큰 */
-  .t-mint{--t1:#EBFAF3; --t2:#D5F1E5; --tone:#2E9E76;}
-  .t-sky{--t1:#EEF5FF; --t2:#DAE9FE; --tone:#2F7BE8;}
-  .t-amber{--t1:#FFF9EB; --t2:#FBE9C6; --tone:#BE8128;}
-  .t-lilac{--t1:#F6F1FF; --t2:#E6DCFB; --tone:#7C5CE0;}
-  .t-peach{--t1:#FFF2EA; --t2:#FCDDCD; --tone:#D9662F;}
-  .t-pink{--t1:#FFF1F6; --t2:#FBD9E5; --tone:#D9507F;}
+  .t-mint{--t1:#E1F8ED; --t2:#C6EDDA; --tone:#1C8A61;}
+  .t-sky{--t1:#E5F1FF; --t2:#CBE1FD; --tone:#2265DA;}
+  .t-amber{--t1:#FFF5DF; --t2:#F8E1AE; --tone:#AE7018;}
+  .t-lilac{--t1:#F1EAFF; --t2:#DCCEFA; --tone:#6B47D4;}
+  .t-peach{--t1:#FFEDE1; --t2:#FAD2BD; --tone:#D0581F;}
+  .t-pink{--t1:#FFEBF1; --t2:#F8CBDC; --tone:#CB3C6E;}
 
   /* ── 히어로 ── */
   .hero{
@@ -99,25 +99,27 @@
   .badges{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:11px; margin-top:20px;}
   .badge{
     position:relative; overflow:hidden;
-    background:#fff; border:1px solid #F2ECE3; border-radius:19px;
+    background:linear-gradient(155deg,var(--b1) 0%,var(--b1) 34%,#FFFFFF 100%);
+    border:1px solid #F1EBE1; border-radius:19px;
     padding:13px 13px 14px;
-    box-shadow:0 1px 2px rgba(43,42,40,.04), 0 10px 24px -14px rgba(43,42,40,.4);
+    box-shadow:0 1px 2px rgba(43,42,40,.04), 0 12px 26px -16px rgba(43,42,40,.45);
   }
-  .badge:before{content:""; position:absolute; inset:0; background:linear-gradient(158deg,var(--b1),rgba(255,255,255,0) 72%); opacity:.85;}
+  .badge:before{content:""; position:absolute; inset:0; background:linear-gradient(140deg,rgba(255,255,255,.35),rgba(255,255,255,0) 52%);}
   .badge > *{position:relative;}
   .badge .bico{
-    width:33px; height:33px; border-radius:11px; margin-bottom:9px;
-    display:grid; place-items:center; color:var(--btone); background:var(--b2);
-    box-shadow:inset 0 1px 0 rgba(255,255,255,.9);
+    width:36px; height:36px; border-radius:12px; margin-bottom:9px;
+    display:grid; place-items:center; color:var(--btone);
+    background:rgba(255,255,255,.92);
+    box-shadow:0 1px 2px rgba(43,42,40,.06), 0 6px 14px -8px rgba(43,42,40,.5);
   }
-  .badge .bico .ic{width:18px; height:18px;}
+  .badge .bico .ic{width:20px; height:20px;}
   .badge .bl{font-size:11.5px; font-weight:750; color:#8C8781; line-height:1.35;}
-  .badge .bv{font-size:21px; font-weight:850; letter-spacing:-.035em; margin-top:3px; line-height:1.2;}
+  .badge .bv{font-size:22px; font-weight:850; letter-spacing:-.035em; margin-top:3px; line-height:1.2;}
   .badge .bv small{display:block; font-size:11.5px; font-weight:700; color:#8C8781; letter-spacing:0; margin-top:3px;}
-  .b-mint{--b1:#E7F8F0; --b2:#DAF3E7; --btone:#2E9E76;}
-  .b-sky{--b1:#ECF3FF; --b2:#D9E8FE; --btone:#2F7BE8;}
-  .b-amber{--b1:#FFF8E8; --b2:#FAE8C4; --btone:#BE8128;}
-  .b-lilac{--b1:#F4EFFF; --b2:#E5DAFB; --btone:#7C5CE0;}
+  .b-mint{--b1:#D6F3E7; --b2:#CBEFDF; --btone:#1C8A61;}
+  .b-sky{--b1:#DCEBFF; --b2:#CFE4FD; --btone:#2265DA;}
+  .b-amber{--b1:#FDF0D5; --b2:#F8E2B2; --btone:#AE7018;}
+  .b-lilac{--b1:#EBE2FE; --b2:#E0D3FA; --btone:#6B47D4;}
 
   /* ── 탭 ── */
   .tabs-outer{
@@ -144,14 +146,14 @@
 
   /* ── 섹션 헤더 ── */
   .sec-head{display:flex; align-items:center; justify-content:space-between; gap:10px; margin:28px 2px 12px;}
-  .sec-head h2{display:flex; align-items:center; gap:9px; margin:0; font-size:17px; font-weight:850; letter-spacing:-.02em;}
+  .sec-head h2{display:flex; align-items:center; gap:9px; margin:0; font-size:17.5px; font-weight:850; letter-spacing:-.02em;}
   .si{
-    flex:0 0 31px; width:31px; height:31px; border-radius:10px;
+    flex:0 0 34px; width:34px; height:34px; border-radius:11px;
     display:grid; place-items:center; color:var(--tone);
     background:linear-gradient(155deg,var(--t1),var(--t2));
     box-shadow:inset 0 1px 0 rgba(255,255,255,.9);
   }
-  .si .ic{width:17px; height:17px;}
+  .si .ic{width:19px; height:19px;}
   .sec-right{display:flex; align-items:center; gap:8px; min-width:0;}
   .sec-head .hint{font-size:11.8px; color:#9A948C; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
   .toggle-all{
@@ -169,12 +171,13 @@
   }
   .card:before{
     content:""; position:absolute; left:0; top:18px; bottom:18px; width:3px;
-    border-radius:0 3px 3px 0; background:var(--accent); opacity:.55;
+    border-radius:0 3px 3px 0; background:var(--accent); opacity:.7;
   }
   .cat-schedule{--accent:#3FAE87;}
   .cat-kdp{--accent:#E0A33C;}
   .cat-sns{--accent:#4A8CF5;}
   .cat-side{--accent:#8B6AE6;}
+  .ico .ic{width:28px; height:28px;}
   .card.open{border-color:#DFE9F8; box-shadow:var(--shadow);}
   .card.hide{display:none;}
   .card-head{
@@ -183,18 +186,19 @@
     background:none; border:none; padding:17px 15px 17px 18px; cursor:pointer;
   }
   .ico{
-    flex:0 0 54px; width:54px; height:54px; border-radius:17px;
+    flex:0 0 56px; width:56px; height:56px; border-radius:18px;
     display:grid; place-items:center; color:var(--tone);
     background:linear-gradient(155deg,var(--t1),var(--t2));
     box-shadow:inset 0 1px 0 rgba(255,255,255,.9), 0 8px 16px -10px rgba(43,42,40,.55);
   }
   .card-txt{flex:1; min-width:0;}
   .card-title{
-    font-size:16px; font-weight:800; letter-spacing:-.02em; line-height:1.4;
+    font-size:16.2px; font-weight:800; letter-spacing:-.02em; line-height:1.4;
     display:flex; align-items:center; gap:6px; flex-wrap:wrap;
   }
   .card-meta{font-size:13px; color:var(--ink-mute); margin-top:4px; line-height:1.5;}
-  .chev{flex:0 0 auto; margin-top:18px; color:#C3BCB1; font-size:10px; transition:transform .22s ease, color .22s ease;}
+  .chev{flex:0 0 auto; margin-top:20px; color:#C7C0B5; transition:transform .22s ease, color .22s ease;}
+  .chev svg{width:16px; height:16px; display:block;}
   .card.open .chev{transform:rotate(180deg); color:#3B82F6;}
 
   .pill{
@@ -207,7 +211,7 @@
   .pill.dot{background:#F4F1EB; color:#8C8781;}
   .pill.lilac{background:#F1ECFD; color:#6A4BD0;}
 
-  .detail{display:none; padding:0 18px 18px 85px;}
+  .detail{display:none; padding:0 18px 18px 88px;}
   .card.open .detail{display:block; animation:fade .24s ease;}
   @keyframes fade{from{opacity:0; transform:translateY(-4px);} to{opacity:1; transform:none;}}
   .detail p{margin:0 0 9px; font-size:13.6px; color:var(--ink-soft); line-height:1.65;}
@@ -289,7 +293,7 @@
     .sec-head h2{font-size:18px;}
   }
   @media (max-width:430px){
-    .detail{padding-left:18px;}
+    .detail{padding-left:18px; padding-top:14px; margin-top:4px; border-top:1px dashed #F2ECE2;}
     .card-meta{font-size:12.8px;}
   }
   @media (prefers-reduced-motion:reduce){
@@ -387,7 +391,7 @@
           <span class="card-title">오늘 자동 루틴 7건 <span class="pill">07:10 → 22:00</span></span>
           <span class="card-meta">07:10 예약 발행 완료 · 다음은 08:30 카드뉴스, 13:00 무드빈 4권</span>
         </span>
-        <span class="chev" aria-hidden="true">▼</span>
+        <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9.5l6 6 6-6"/></svg></span>
       </button>
       <div class="detail">
         <ul class="timeline">
@@ -431,7 +435,7 @@
           <span class="card-title">오늘 정하면 좋은 것 <span class="pill warn">12/02 마감</span></span>
           <span class="card-meta">로스트인서울 홀리데이 릴스 캠페인 — 수영복 + 20만 원</span>
         </span>
-        <span class="chev" aria-hidden="true">▼</span>
+        <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9.5l6 6 6-6"/></svg></span>
       </button>
       <div class="detail">
         <p>수영 브랜드 <strong>로스트인서울</strong> 홀리데이 릴스 캠페인이 <strong>내일(12/2) 마감</strong>이에요.</p>
@@ -450,7 +454,7 @@
           <span class="card-title">다음 예약 7건 <span class="pill dot">12/01 ~ 2027-01-04</span></span>
           <span class="card-meta">무드빈 4권 → 백구 3권 → 12/06 출판 3건 → 12/07 폐업·지원금</span>
         </span>
-        <span class="chev" aria-hidden="true">▼</span>
+        <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9.5l6 6 6-6"/></svg></span>
       </button>
       <div class="detail">
         <ul class="klist">
@@ -480,7 +484,7 @@
           <span class="card-title">Live 7권 <span class="pill">판매 중</span></span>
           <span class="card-meta">무드빈 1·2권 · 요리책 eBook·페이퍼백 · 크리스마스 부티크 · K-팝 로맨스 1·2권</span>
         </span>
-        <span class="chev" aria-hidden="true">▼</span>
+        <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9.5l6 6 6-6"/></svg></span>
       </button>
       <div class="detail">
         <table class="tbl">
@@ -510,7 +514,7 @@
           <span class="card-title">12/06 출판 예약 3권 <span class="pill dot">한도 리셋 대기</span></span>
           <span class="card-meta">백구 1·2권 페이퍼백 · K-팝 로맨스 3권 eBook — 일요일 09:00 한도 풀리면 바로</span>
         </span>
-        <span class="chev" aria-hidden="true">▼</span>
+        <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9.5l6 6 6-6"/></svg></span>
       </button>
       <div class="detail">
         <ul class="klist">
@@ -529,7 +533,7 @@
           <span class="card-title">제작 중 2권 <span class="pill lilac">오늘 13:00</span></span>
           <span class="card-meta">무드빈 4권 겨울·새해 (표지 2종) · 백구 3권 세계야경 (12/02)</span>
         </span>
-        <span class="chev" aria-hidden="true">▼</span>
+        <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9.5l6 6 6-6"/></svg></span>
       </button>
       <div class="detail">
         <ul class="klist">
@@ -555,7 +559,7 @@
           <span class="card-title">인스타 @swim_guni00 <span class="pill info">7일 1.6만</span></span>
           <span class="card-meta">팔로워 2,305 · 조회한 계정 4,575 · 비팔로워 58.8% · 릴스 49.5%</span>
         </span>
-        <span class="chev" aria-hidden="true">▼</span>
+        <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9.5l6 6 6-6"/></svg></span>
       </button>
       <div class="detail">
         <table class="tbl">
@@ -582,7 +586,7 @@
           <span class="card-title">인스타 @moodbean.daily <span class="pill warn">릴스 집중</span></span>
           <span class="card-meta">팔로워 1 · 릴스 91회 / 캐러셀 0 · 30일 콘텐츠 98.4%가 릴스</span>
         </span>
-        <span class="chev" aria-hidden="true">▼</span>
+        <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9.5l6 6 6-6"/></svg></span>
       </button>
       <div class="detail">
         <table class="tbl">
@@ -606,7 +610,7 @@
           <span class="card-title">스레드 두 계정</span>
           <span class="card-meta">스윔구니 팔로워 2,569 · 30일 조회 3,496 / 모드빈 첫 글 20회</span>
         </span>
-        <span class="chev" aria-hidden="true">▼</span>
+        <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9.5l6 6 6-6"/></svg></span>
       </button>
       <div class="detail">
         <ul class="klist">
@@ -629,7 +633,7 @@
           <span class="card-title">네이버 클립 <span class="pill">7일 조회 +52%</span></span>
           <span class="card-meta">팔로워 382 · 7일 조회 76 · 인스타 릴스와 같은 영상</span>
         </span>
-        <span class="chev" aria-hidden="true">▼</span>
+        <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9.5l6 6 6-6"/></svg></span>
       </button>
       <div class="detail">
         <ul class="klist">
@@ -647,7 +651,7 @@
           <span class="card-title">네이버 블로그 swim_guni00</span>
           <span class="card-meta">11/29 방문자 80 · 11월 애드포스트 92,028원</span>
         </span>
-        <span class="chev" aria-hidden="true">▼</span>
+        <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9.5l6 6 6-6"/></svg></span>
       </button>
       <div class="detail">
         <ul class="klist">
@@ -669,14 +673,14 @@
           <span class="card-title">티스토리 · 유튜브 <span class="pill info">오늘 10:00 마무리</span></span>
           <span class="card-meta">유튜브 MoodBean 세팅 완료 · 티스토리 애드센스 재승인 손질 마지막 단계</span>
         </span>
-        <span class="chev" aria-hidden="true">▼</span>
+        <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9.5l6 6 6-6"/></svg></span>
       </button>
       <div class="detail">
         <ul class="klist">
-          <li><strong>유튜브</strong> — MoodBean 채널·프로필 세팅 완료</li>
-          <li><strong>티스토리 trend-setteryo</strong> — 상단 메뉴(About·Contact·Privacy) 노출 + 11/30 발행 글 2편 줄바꿈 정리</li>
-          <li>오늘 10:00에 스킨 정리와 <strong>새 글 1편</strong>을 마무리하면 애드센스 재승인 서류가 갖춰져요</li>
-          <li>애드센스 사이트 추가는 <strong>12/04(금)</strong> 예정</li>
+          <li><strong>유튜브 @MoodBeanComics</strong> — 채널명·프로필 사진·링크 개편 완료, 첫 쇼츠 게시</li>
+          <li><strong>티스토리 trend-setteryo</strong> — 애드센스 연결 + 필수 페이지 3종·실용 글 2편 발행 완료</li>
+          <li>오늘 10:00 — 스킨 메뉴 노출, 글 2편 줄바꿈 정리, <strong>새 글 1편</strong> 발행</li>
+          <li>애드센스에 사이트 추가·검토 요청은 <strong>12/04(금)</strong> 예정</li>
         </ul>
         <div class="links">
           <a class="lnk" href="https://trend-setteryo.tistory.com" target="_blank" rel="noopener">티스토리 바로가기 <span class="ar">↗</span></a>
@@ -699,7 +703,7 @@
           <span class="card-title">DataAnnotation <span class="pill warn">We review</span></span>
           <span class="card-meta">심사 대기 · 금오공대 2005–2020 경력 반영 · 2시간마다 메일 감시</span>
         </span>
-        <span class="chev" aria-hidden="true">▼</span>
+        <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9.5l6 6 6-6"/></svg></span>
       </button>
       <div class="detail">
         <p>가입과 평가는 끝났고 지금은 <strong>「We review」</strong> 대기 상태예요. 프로필 경력은 <strong>금오공과대학교 2005–2020</strong>만 넣어 뒀어요.</p>
@@ -717,7 +721,7 @@
           <span class="card-title">당근 「모두이사」 광고 <span class="pill">광고중</span></span>
           <span class="card-meta">하루 예산 5,000원 → 1만원 상향 · 지원금 12/10 만료</span>
         </span>
-        <span class="chev" aria-hidden="true">▼</span>
+        <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9.5l6 6 6-6"/></svg></span>
       </button>
       <div class="detail">
         <ul class="klist">
@@ -735,7 +739,7 @@
           <span class="card-title">수영용품 협찬 <span class="pill">미디어킷 완성</span></span>
           <span class="card-meta">1장 미디어킷 · 3채널 패키지 단가표 · 로스트인서울 12/02 마감</span>
         </span>
-        <span class="chev" aria-hidden="true">▼</span>
+        <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9.5l6 6 6-6"/></svg></span>
       </button>
       <div class="detail">
         <ul class="klist">
@@ -754,7 +758,7 @@
           <span class="card-title">정부지원금 · 폐업 정리 <span class="pill lilac">12/07 신청</span></span>
           <span class="card-meta">리치컴퍼니 폐업 + 희망리턴패키지 신청 · 내년 창업지원 자격</span>
         </span>
-        <span class="chev" aria-hidden="true">▼</span>
+        <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9.5l6 6 6-6"/></svg></span>
       </button>
       <div class="detail">
         <ul class="klist">
@@ -772,7 +776,7 @@
           <span class="card-title">마이온(MYON) 앱 <span class="pill info">v0.4</span></span>
           <span class="card-meta">Expo v0.4 시제품 · 사업계획서 초안 완료 · 와디즈는 v0.5 이후</span>
         </span>
-        <span class="chev" aria-hidden="true">▼</span>
+        <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9.5l6 6 6-6"/></svg></span>
       </button>
       <div class="detail">
         <ul class="klist">
