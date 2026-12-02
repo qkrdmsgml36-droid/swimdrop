@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T06:04:54.728Z",
+  "updatedAt": "2026-12-02T03:29:54.628Z",
   "brands": [
     {
       "key": "jolyn",
@@ -27,9 +27,9 @@
       "url": "https://www.nike.com/kr/",
       "source": "nike.com/kr (공식 사이트)",
       "status": "live",
-      "count": 39,
+      "count": 40,
       "baselineAt": "2026-11-30T23:23:08.036Z",
-      "message": "39개 상품 자동 수집"
+      "message": "40개 상품 자동 수집"
     },
     {
       "key": "keelow",
@@ -76,7 +76,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_15260644016301",
@@ -91,7 +91,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_15260641820845",
@@ -106,7 +106,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_15253952364717",
@@ -121,7 +121,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_15253083193517",
@@ -136,7 +136,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_15253067890861",
@@ -151,7 +151,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_15244352979117",
@@ -166,7 +166,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_15244342198445",
@@ -181,7 +181,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_15244201558189",
@@ -196,7 +196,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_15244189204653",
@@ -211,7 +211,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_15244134482093",
@@ -226,7 +226,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_15244121309357",
@@ -241,7 +241,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_15244046860461",
@@ -256,7 +256,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_15244037030061",
@@ -271,7 +271,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_15243982471341",
@@ -286,7 +286,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_15243961630893",
@@ -301,7 +301,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_15243856969901",
@@ -316,7 +316,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_15243849334957",
@@ -331,7 +331,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_15243501928621",
@@ -346,7 +346,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_15243492589741",
@@ -361,7 +361,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_15243449893037",
@@ -376,7 +376,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_15243446321325",
@@ -391,7 +391,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_15243413553325",
@@ -406,7 +406,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_15243403853997",
@@ -421,7 +421,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_15221192622253",
@@ -436,7 +436,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_15221191278765",
@@ -451,7 +451,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_15217130209453",
@@ -466,7 +466,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_15217129947309",
@@ -481,7 +481,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_15217129291949",
@@ -496,7 +496,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_15209141764269",
@@ -511,7 +511,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_10321680269485",
@@ -526,7 +526,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_10321680203949",
@@ -541,7 +541,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_10321680171181",
@@ -556,7 +556,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_10321680138413",
@@ -571,7 +571,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_10321680105645",
@@ -586,7 +586,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_10321680072877",
@@ -601,7 +601,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_10321680040109",
@@ -616,7 +616,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_10321680007341",
@@ -631,7 +631,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_10321679974573",
@@ -646,7 +646,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_10321679843501",
@@ -661,7 +661,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_10321679810733",
@@ -676,7 +676,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_10321679777965",
@@ -691,7 +691,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_10321679745197",
@@ -706,7 +706,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_10321679712429",
@@ -721,7 +721,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_10321679679661",
@@ -736,7 +736,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_10321679646893",
@@ -751,7 +751,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_10321679614125",
@@ -766,7 +766,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jolyn_10321679581357",
@@ -781,7 +781,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jadeswim_7639451959363",
@@ -796,7 +796,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jadeswim_7548872654915",
@@ -811,7 +811,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jadeswim_7548824453187",
@@ -826,7 +826,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jadeswim_7546692829251",
@@ -841,7 +841,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jadeswim_7546689060931",
@@ -856,7 +856,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jadeswim_7546230112323",
@@ -871,7 +871,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jadeswim_7546223788099",
@@ -886,7 +886,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jadeswim_7546193870915",
@@ -901,7 +901,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jadeswim_7385440714819",
@@ -916,7 +916,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jadeswim_7385414926403",
@@ -931,7 +931,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jadeswim_7333340348483",
@@ -946,7 +946,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jadeswim_7333320327235",
@@ -961,7 +961,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jadeswim_6894424817731",
@@ -976,7 +976,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jadeswim_6800453632067",
@@ -991,7 +991,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jadeswim_6787664871491",
@@ -1006,7 +1006,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jadeswim_6781889085507",
@@ -1021,7 +1021,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jadeswim_6662847004739",
@@ -1036,7 +1036,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jadeswim_4584347238467",
@@ -1051,7 +1051,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jadeswim_4584327020611",
@@ -1066,7 +1066,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jadeswim_4583144849475",
@@ -1081,7 +1081,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jadeswim_4583139344451",
@@ -1096,7 +1096,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jadeswim_4583136788547",
@@ -1111,7 +1111,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jadeswim_4583133741123",
@@ -1126,7 +1126,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jadeswim_4583102545987",
@@ -1141,7 +1141,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jadeswim_4583071875139",
@@ -1156,7 +1156,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jadeswim_4583067942979",
@@ -1171,7 +1171,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jadeswim_4582600540227",
@@ -1186,7 +1186,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jadeswim_4582536249411",
@@ -1201,7 +1201,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jadeswim_4582459539523",
@@ -1216,7 +1216,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jadeswim_4582450987075",
@@ -1231,7 +1231,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jadeswim_4582440632387",
@@ -1246,7 +1246,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jadeswim_4582428803139",
@@ -1261,7 +1261,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jadeswim_4501370732611",
@@ -1276,7 +1276,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jadeswim_4411504394307",
@@ -1291,7 +1291,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "jadeswim_4389482364995",
@@ -1306,7 +1306,23 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
+    },
+    {
+      "id": "nike_IQ7988-241",
+      "brand": "나이키",
+      "name": "나이키 스윔 브레이커 남성 7인치 전체 안감 발리 쇼츠",
+      "image": "https://static.nike.com/a/images/t_default/4923abab-4c55-430b-ae91-46ba876131e8/NK+NIKE+INC+GFX+7+VOLLEY.png",
+      "price": "99000",
+      "currency": "KRW",
+      "available": null,
+      "url": "https://www.nike.com/kr/t/나이키-스윔-브레이커-남성-7인치-풀리-라인드-발리-쇼츠-uyPh5Wgo/IQ7988-241",
+      "createdAt": null,
+      "newUntil": null,
+      "source": "nike.com/kr (공식 사이트)",
+      "firstSeenAt": "2026-12-02T03:29:54.627Z",
+      "isNew": true,
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "nike_IQ7742-452",
@@ -1322,7 +1338,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "nike_CZ2372-010",
@@ -1338,7 +1354,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "nike_HV7105-010",
@@ -1354,7 +1370,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "nike_IQ7784-010",
@@ -1370,7 +1386,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "nike_IQ7995-649",
@@ -1386,7 +1402,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "nike_IQ7751-012",
@@ -1402,7 +1418,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "nike_IQ7829-100",
@@ -1418,7 +1434,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "nike_IQ7806-100",
@@ -1434,7 +1450,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "nike_IQ7995-010",
@@ -1450,7 +1466,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "nike_IQ7814-452",
@@ -1466,7 +1482,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "nike_IQ7794-657",
@@ -1482,7 +1498,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "nike_IQ7940-657",
@@ -1498,7 +1514,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "nike_IQ7815-010",
@@ -1514,7 +1530,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "nike_IU1271-452",
@@ -1530,7 +1546,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "nike_IQ7768-497",
@@ -1546,7 +1562,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "nike_HV8596-522",
@@ -1562,7 +1578,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "nike_IQ7742-010",
@@ -1578,7 +1594,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "nike_IQ7795-365",
@@ -1594,7 +1610,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "nike_DM3772-010",
@@ -1610,7 +1626,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "nike_DX6115-010",
@@ -1626,7 +1642,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "nike_IQ7995-337",
@@ -1642,7 +1658,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "nike_IQ7716-569",
@@ -1658,7 +1674,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "nike_IQ7742-365",
@@ -1674,231 +1690,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
-    },
-    {
-      "id": "nike_DX6115-073",
-      "brand": "나이키",
-      "name": "나이키 스윔 하이드로가드 에센셜 남성 드라이 핏 UV 긴팔 후드 탑",
-      "image": "https://static.nike.com/a/images/t_default/e42bdf99-5d49-4d37-b352-7cf12718d2f7/NK+HEATHER+LNG+SLV+HOOD+HYDRO.png",
-      "price": "99000",
-      "currency": "KRW",
-      "available": null,
-      "url": "https://www.nike.com/kr/t/나이키-스윔-하이드로가드-에센셜-남성-드라이-핏-uv-긴팔-후드-탑-lQUNgsUg/DX6115-073",
-      "createdAt": null,
-      "newUntil": null,
-      "source": "nike.com/kr (공식 사이트)",
-      "firstSeenAt": "2026-11-30T23:18:18.294Z",
-      "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
-    },
-    {
-      "id": "nike_DX6115-410",
-      "brand": "나이키",
-      "name": "나이키 스윔 하이드로가드 에센셜 남성 드라이 핏 UV 긴팔 후드 탑",
-      "image": "https://static.nike.com/a/images/t_default/ed1a2a76-a477-42a6-b001-34ce287af472/NK+HEATHER+LNG+SLV+HOOD+HYDRO.png",
-      "price": "84100",
-      "currency": "KRW",
-      "available": null,
-      "url": "https://www.nike.com/kr/t/나이키-스윔-하이드로가드-에센셜-남성-드라이-핏-uv-긴팔-후드-탑-lQUNgsUg/DX6115-410",
-      "createdAt": null,
-      "newUntil": null,
-      "source": "nike.com/kr (공식 사이트)",
-      "firstSeenAt": "2026-11-30T23:18:18.294Z",
-      "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
-    },
-    {
-      "id": "nike_DM3768-100",
-      "brand": "나이키",
-      "name": "나이키 스윔 하이드로가드 에센셜 남성 드라이 핏 UV 긴팔 탑",
-      "image": "https://static.nike.com/a/images/t_default/20663e57-48e3-4b3e-8d93-5f43a4059566/NK+ESSENTIAL+LONG+SLV+HYDRO.png",
-      "price": "75600",
-      "currency": "KRW",
-      "available": null,
-      "url": "https://www.nike.com/kr/t/나이키-스윔-하이드로가드-에센셜-남성-드라이-핏-uv-긴팔-탑-ewW4hn0J/DM3768-100",
-      "createdAt": null,
-      "newUntil": null,
-      "source": "nike.com/kr (공식 사이트)",
-      "firstSeenAt": "2026-11-30T23:18:18.294Z",
-      "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
-    },
-    {
-      "id": "nike_DO8951-001",
-      "brand": "나이키",
-      "name": "ACG 에어 데슈츠+ 샌들",
-      "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/d7a785a1-713a-4d03-8532-a361c6572f59/ACG+AIR+DESCHUTZ%2B.png",
-      "price": "84100",
-      "currency": "KRW",
-      "available": null,
-      "url": "https://www.nike.com/kr/t/acg-에어-데슈츠-샌들-iQExmtCM/DO8951-001",
-      "createdAt": null,
-      "newUntil": null,
-      "source": "nike.com/kr (공식 사이트)",
-      "firstSeenAt": "2026-11-30T23:18:18.294Z",
-      "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
-    },
-    {
-      "id": "nike_CZ2372-100",
-      "brand": "나이키",
-      "name": "나이키 스윔 하이드로가드 여성 드라이 핏 UV 긴팔 탑",
-      "image": "https://static.nike.com/a/images/t_default/c22b1974-b932-4c31-aa6c-407ca7d0ba41/NK+ESS+LS+HYDRO.png",
-      "price": "75600",
-      "currency": "KRW",
-      "available": null,
-      "url": "https://www.nike.com/kr/t/나이키-스윔-하이드로가드-여성-드라이-핏-uv-긴팔-탑-7PAy1Kg5/CZ2372-100",
-      "createdAt": null,
-      "newUntil": null,
-      "source": "nike.com/kr (공식 사이트)",
-      "firstSeenAt": "2026-11-30T23:18:18.294Z",
-      "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
-    },
-    {
-      "id": "nike_DM3770-010",
-      "brand": "나이키",
-      "name": "나이키 스윔 하이드로가드 에센셜 남성 민소매 탑",
-      "image": "https://static.nike.com/a/images/t_default/95d7e89a-b1b9-4c5c-a57c-7252a0bee58d/NK+HEATER++SLVLESS+HYDRO.png",
-      "price": "50100",
-      "currency": "KRW",
-      "available": null,
-      "url": "https://www.nike.com/kr/t/나이키-스윔-하이드로가드-에센셜-남성-민소매-탑-d3ybclOU/DM3770-010",
-      "createdAt": null,
-      "newUntil": null,
-      "source": "nike.com/kr (공식 사이트)",
-      "firstSeenAt": "2026-11-30T23:18:18.294Z",
-      "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
-    },
-    {
-      "id": "nike_DM3765-100",
-      "brand": "나이키",
-      "name": "나이키 스윔 하이드로가드 에센셜 남성 드라이 핏 UV 반팔 탑",
-      "image": "https://static.nike.com/a/images/t_default/05a8977b-8f7e-4292-bdf4-e5b62e3d4294/NK+ESSENTIAL+SHORT+SLV+HYDRO.png",
-      "price": "67100",
-      "currency": "KRW",
-      "available": null,
-      "url": "https://www.nike.com/kr/t/나이키-스윔-하이드로가드-에센셜-남성-드라이-핏-uv-반팔-탑-bCUiroFS/DM3765-100",
-      "createdAt": null,
-      "newUntil": null,
-      "source": "nike.com/kr (공식 사이트)",
-      "firstSeenAt": "2026-11-30T23:18:18.294Z",
-      "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
-    },
-    {
-      "id": "nike_DM3765-410",
-      "brand": "나이키",
-      "name": "나이키 스윔 하이드로가드 에센셜 남성 드라이 핏 UV 반팔 탑",
-      "image": "https://static.nike.com/a/images/t_default/471929d1-aa2e-4ba5-b888-ddf282798899/NK+ESSENTIAL+SHORT+SLV+HYDRO.png",
-      "price": "79000",
-      "currency": "KRW",
-      "available": null,
-      "url": "https://www.nike.com/kr/t/나이키-스윔-하이드로가드-에센셜-남성-드라이-핏-uv-반팔-탑-bCUiroFS/DM3765-410",
-      "createdAt": null,
-      "newUntil": null,
-      "source": "nike.com/kr (공식 사이트)",
-      "firstSeenAt": "2026-11-30T23:18:18.294Z",
-      "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
-    },
-    {
-      "id": "nike_HV8593-012",
-      "brand": "나이키",
-      "name": "나이키 스윔 스윔 타월",
-      "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/69ff36f8-a136-4e51-946d-daa141701e64/NIKE+SWIM+TOWEL.png",
-      "price": "39000",
-      "currency": "KRW",
-      "available": null,
-      "url": "https://www.nike.com/kr/t/나이키-스윔-스윔-타월-kkFlVfk4/HV8593-012",
-      "createdAt": null,
-      "newUntil": null,
-      "source": "nike.com/kr (공식 사이트)",
-      "firstSeenAt": "2026-11-30T23:18:18.294Z",
-      "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
-    },
-    {
-      "id": "nike_HV8593-406",
-      "brand": "나이키",
-      "name": "나이키 스윔 스윔 타월",
-      "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/515b7655-9ff3-4ee5-a5b1-a99475f6b48d/NIKE+SWIM+TOWEL.png",
-      "price": "39000",
-      "currency": "KRW",
-      "available": null,
-      "url": "https://www.nike.com/kr/t/나이키-스윔-스윔-타월-kkFlVfk4/HV8593-406",
-      "createdAt": null,
-      "newUntil": null,
-      "source": "nike.com/kr (공식 사이트)",
-      "firstSeenAt": "2026-11-30T23:18:18.294Z",
-      "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
-    },
-    {
-      "id": "nike_DM3745-010",
-      "brand": "나이키",
-      "name": "나이키 스윔 에포트리스 에센셜 여성 보드쇼츠",
-      "image": "https://static.nike.com/a/images/t_default/396e0ffc-6d5b-41bc-9b49-56dbd6dbfd39/NK+SWIM+BOARDSHORT.png",
-      "price": "79000",
-      "currency": "KRW",
-      "available": null,
-      "url": "https://www.nike.com/kr/t/나이키-스윔-에포트리스-에센셜-여성-보드쇼츠-caSe9zmA/DM3745-010",
-      "createdAt": null,
-      "newUntil": null,
-      "source": "nike.com/kr (공식 사이트)",
-      "firstSeenAt": "2026-11-30T23:18:18.294Z",
-      "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
-    },
-    {
-      "id": "nike_DM3745-410",
-      "brand": "나이키",
-      "name": "나이키 스윔 에포트리스 에센셜 여성 보드쇼츠",
-      "image": "https://static.nike.com/a/images/t_default/845118be-9339-4689-a05d-511bf27feb9f/NK+SWIM+BOARDSHORT.png",
-      "price": "79000",
-      "currency": "KRW",
-      "available": null,
-      "url": "https://www.nike.com/kr/t/나이키-스윔-에포트리스-에센셜-여성-보드쇼츠-caSe9zmA/DM3745-410",
-      "createdAt": null,
-      "newUntil": null,
-      "source": "nike.com/kr (공식 사이트)",
-      "firstSeenAt": "2026-11-30T23:18:18.294Z",
-      "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
-    },
-    {
-      "id": "nike_DV2704-010",
-      "brand": "나이키",
-      "name": "나이키 스윔 슬링 백(10L)",
-      "image": "https://static.nike.com/a/images/t_default/027a87e1-911f-4f70-8c78-23128005b586/NIKE+MESH+SLING+BAG+10L.png",
-      "price": "69000",
-      "currency": "KRW",
-      "available": null,
-      "url": "https://www.nike.com/kr/t/나이키-스윔-슬링-백10l-CZTnvUup/DV2704-010",
-      "createdAt": null,
-      "newUntil": null,
-      "source": "nike.com/kr (공식 사이트)",
-      "firstSeenAt": "2026-11-30T23:18:18.294Z",
-      "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
-    },
-    {
-      "id": "nike_HV7044-010",
-      "brand": "나이키",
-      "name": "나이키 스윔 브레이커 에센셜 남성 9인치 브리프 라인드 발리 쇼츠",
-      "image": "https://static.nike.com/a/images/t_default/54bf4bc6-81a1-445c-a38b-2954228e5cde/NK+ESSENT+9+VOLLEY+SHORT.png",
-      "price": "79000",
-      "currency": "KRW",
-      "available": null,
-      "url": "https://www.nike.com/kr/t/나이키-스윔-브레이커-에센셜-남성-9인치-브리프-라인드-발리-쇼츠-2uukTKii/HV7044-010",
-      "createdAt": null,
-      "newUntil": null,
-      "source": "nike.com/kr (공식 사이트)",
-      "firstSeenAt": "2026-11-30T23:18:18.294Z",
-      "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "nike_DV0136-539",
@@ -1914,7 +1706,231 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
+    },
+    {
+      "id": "nike_DX6115-410",
+      "brand": "나이키",
+      "name": "나이키 스윔 하이드로가드 에센셜 남성 드라이 핏 UV 긴팔 후드 탑",
+      "image": "https://static.nike.com/a/images/t_default/ed1a2a76-a477-42a6-b001-34ce287af472/NK+HEATHER+LNG+SLV+HOOD+HYDRO.png",
+      "price": "84100",
+      "currency": "KRW",
+      "available": null,
+      "url": "https://www.nike.com/kr/t/나이키-스윔-하이드로가드-에센셜-남성-드라이-핏-uv-긴팔-후드-탑-lQUNgsUg/DX6115-410",
+      "createdAt": null,
+      "newUntil": null,
+      "source": "nike.com/kr (공식 사이트)",
+      "firstSeenAt": "2026-11-30T23:18:18.294Z",
+      "isNew": false,
+      "checkedAt": "2026-12-02T03:29:54.627Z"
+    },
+    {
+      "id": "nike_DX6115-073",
+      "brand": "나이키",
+      "name": "나이키 스윔 하이드로가드 에센셜 남성 드라이 핏 UV 긴팔 후드 탑",
+      "image": "https://static.nike.com/a/images/t_default/e42bdf99-5d49-4d37-b352-7cf12718d2f7/NK+HEATHER+LNG+SLV+HOOD+HYDRO.png",
+      "price": "99000",
+      "currency": "KRW",
+      "available": null,
+      "url": "https://www.nike.com/kr/t/나이키-스윔-하이드로가드-에센셜-남성-드라이-핏-uv-긴팔-후드-탑-lQUNgsUg/DX6115-073",
+      "createdAt": null,
+      "newUntil": null,
+      "source": "nike.com/kr (공식 사이트)",
+      "firstSeenAt": "2026-11-30T23:18:18.294Z",
+      "isNew": false,
+      "checkedAt": "2026-12-02T03:29:54.627Z"
+    },
+    {
+      "id": "nike_DM3768-100",
+      "brand": "나이키",
+      "name": "나이키 스윔 하이드로가드 에센셜 남성 드라이 핏 UV 긴팔 탑",
+      "image": "https://static.nike.com/a/images/t_default/20663e57-48e3-4b3e-8d93-5f43a4059566/NK+ESSENTIAL+LONG+SLV+HYDRO.png",
+      "price": "75600",
+      "currency": "KRW",
+      "available": null,
+      "url": "https://www.nike.com/kr/t/나이키-스윔-하이드로가드-에센셜-남성-드라이-핏-uv-긴팔-탑-ewW4hn0J/DM3768-100",
+      "createdAt": null,
+      "newUntil": null,
+      "source": "nike.com/kr (공식 사이트)",
+      "firstSeenAt": "2026-11-30T23:18:18.294Z",
+      "isNew": false,
+      "checkedAt": "2026-12-02T03:29:54.627Z"
+    },
+    {
+      "id": "nike_DO8951-001",
+      "brand": "나이키",
+      "name": "ACG 에어 데슈츠+ 샌들",
+      "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/d7a785a1-713a-4d03-8532-a361c6572f59/ACG+AIR+DESCHUTZ%2B.png",
+      "price": "84100",
+      "currency": "KRW",
+      "available": null,
+      "url": "https://www.nike.com/kr/t/acg-에어-데슈츠-샌들-iQExmtCM/DO8951-001",
+      "createdAt": null,
+      "newUntil": null,
+      "source": "nike.com/kr (공식 사이트)",
+      "firstSeenAt": "2026-11-30T23:18:18.294Z",
+      "isNew": false,
+      "checkedAt": "2026-12-02T03:29:54.627Z"
+    },
+    {
+      "id": "nike_CZ2372-100",
+      "brand": "나이키",
+      "name": "나이키 스윔 하이드로가드 여성 드라이 핏 UV 긴팔 탑",
+      "image": "https://static.nike.com/a/images/t_default/c22b1974-b932-4c31-aa6c-407ca7d0ba41/NK+ESS+LS+HYDRO.png",
+      "price": "75600",
+      "currency": "KRW",
+      "available": null,
+      "url": "https://www.nike.com/kr/t/나이키-스윔-하이드로가드-여성-드라이-핏-uv-긴팔-탑-7PAy1Kg5/CZ2372-100",
+      "createdAt": null,
+      "newUntil": null,
+      "source": "nike.com/kr (공식 사이트)",
+      "firstSeenAt": "2026-11-30T23:18:18.294Z",
+      "isNew": false,
+      "checkedAt": "2026-12-02T03:29:54.627Z"
+    },
+    {
+      "id": "nike_DM3770-010",
+      "brand": "나이키",
+      "name": "나이키 스윔 하이드로가드 에센셜 남성 민소매 탑",
+      "image": "https://static.nike.com/a/images/t_default/95d7e89a-b1b9-4c5c-a57c-7252a0bee58d/NK+HEATER++SLVLESS+HYDRO.png",
+      "price": "50100",
+      "currency": "KRW",
+      "available": null,
+      "url": "https://www.nike.com/kr/t/나이키-스윔-하이드로가드-에센셜-남성-민소매-탑-d3ybclOU/DM3770-010",
+      "createdAt": null,
+      "newUntil": null,
+      "source": "nike.com/kr (공식 사이트)",
+      "firstSeenAt": "2026-11-30T23:18:18.294Z",
+      "isNew": false,
+      "checkedAt": "2026-12-02T03:29:54.627Z"
+    },
+    {
+      "id": "nike_DM3765-100",
+      "brand": "나이키",
+      "name": "나이키 스윔 하이드로가드 에센셜 남성 드라이 핏 UV 반팔 탑",
+      "image": "https://static.nike.com/a/images/t_default/05a8977b-8f7e-4292-bdf4-e5b62e3d4294/NK+ESSENTIAL+SHORT+SLV+HYDRO.png",
+      "price": "67100",
+      "currency": "KRW",
+      "available": null,
+      "url": "https://www.nike.com/kr/t/나이키-스윔-하이드로가드-에센셜-남성-드라이-핏-uv-반팔-탑-bCUiroFS/DM3765-100",
+      "createdAt": null,
+      "newUntil": null,
+      "source": "nike.com/kr (공식 사이트)",
+      "firstSeenAt": "2026-11-30T23:18:18.294Z",
+      "isNew": false,
+      "checkedAt": "2026-12-02T03:29:54.627Z"
+    },
+    {
+      "id": "nike_DM3765-410",
+      "brand": "나이키",
+      "name": "나이키 스윔 하이드로가드 에센셜 남성 드라이 핏 UV 반팔 탑",
+      "image": "https://static.nike.com/a/images/t_default/471929d1-aa2e-4ba5-b888-ddf282798899/NK+ESSENTIAL+SHORT+SLV+HYDRO.png",
+      "price": "79000",
+      "currency": "KRW",
+      "available": null,
+      "url": "https://www.nike.com/kr/t/나이키-스윔-하이드로가드-에센셜-남성-드라이-핏-uv-반팔-탑-bCUiroFS/DM3765-410",
+      "createdAt": null,
+      "newUntil": null,
+      "source": "nike.com/kr (공식 사이트)",
+      "firstSeenAt": "2026-11-30T23:18:18.294Z",
+      "isNew": false,
+      "checkedAt": "2026-12-02T03:29:54.627Z"
+    },
+    {
+      "id": "nike_HV8593-012",
+      "brand": "나이키",
+      "name": "나이키 스윔 스윔 타월",
+      "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/69ff36f8-a136-4e51-946d-daa141701e64/NIKE+SWIM+TOWEL.png",
+      "price": "39000",
+      "currency": "KRW",
+      "available": null,
+      "url": "https://www.nike.com/kr/t/나이키-스윔-스윔-타월-kkFlVfk4/HV8593-012",
+      "createdAt": null,
+      "newUntil": null,
+      "source": "nike.com/kr (공식 사이트)",
+      "firstSeenAt": "2026-11-30T23:18:18.294Z",
+      "isNew": false,
+      "checkedAt": "2026-12-02T03:29:54.627Z"
+    },
+    {
+      "id": "nike_HV8593-406",
+      "brand": "나이키",
+      "name": "나이키 스윔 스윔 타월",
+      "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/515b7655-9ff3-4ee5-a5b1-a99475f6b48d/NIKE+SWIM+TOWEL.png",
+      "price": "39000",
+      "currency": "KRW",
+      "available": null,
+      "url": "https://www.nike.com/kr/t/나이키-스윔-스윔-타월-kkFlVfk4/HV8593-406",
+      "createdAt": null,
+      "newUntil": null,
+      "source": "nike.com/kr (공식 사이트)",
+      "firstSeenAt": "2026-11-30T23:18:18.294Z",
+      "isNew": false,
+      "checkedAt": "2026-12-02T03:29:54.627Z"
+    },
+    {
+      "id": "nike_DM3745-010",
+      "brand": "나이키",
+      "name": "나이키 스윔 에포트리스 에센셜 여성 보드쇼츠",
+      "image": "https://static.nike.com/a/images/t_default/396e0ffc-6d5b-41bc-9b49-56dbd6dbfd39/NK+SWIM+BOARDSHORT.png",
+      "price": "79000",
+      "currency": "KRW",
+      "available": null,
+      "url": "https://www.nike.com/kr/t/나이키-스윔-에포트리스-에센셜-여성-보드쇼츠-caSe9zmA/DM3745-010",
+      "createdAt": null,
+      "newUntil": null,
+      "source": "nike.com/kr (공식 사이트)",
+      "firstSeenAt": "2026-11-30T23:18:18.294Z",
+      "isNew": false,
+      "checkedAt": "2026-12-02T03:29:54.627Z"
+    },
+    {
+      "id": "nike_DM3745-410",
+      "brand": "나이키",
+      "name": "나이키 스윔 에포트리스 에센셜 여성 보드쇼츠",
+      "image": "https://static.nike.com/a/images/t_default/845118be-9339-4689-a05d-511bf27feb9f/NK+SWIM+BOARDSHORT.png",
+      "price": "79000",
+      "currency": "KRW",
+      "available": null,
+      "url": "https://www.nike.com/kr/t/나이키-스윔-에포트리스-에센셜-여성-보드쇼츠-caSe9zmA/DM3745-410",
+      "createdAt": null,
+      "newUntil": null,
+      "source": "nike.com/kr (공식 사이트)",
+      "firstSeenAt": "2026-11-30T23:18:18.294Z",
+      "isNew": false,
+      "checkedAt": "2026-12-02T03:29:54.627Z"
+    },
+    {
+      "id": "nike_DV2704-010",
+      "brand": "나이키",
+      "name": "나이키 스윔 슬링 백(10L)",
+      "image": "https://static.nike.com/a/images/t_default/027a87e1-911f-4f70-8c78-23128005b586/NIKE+MESH+SLING+BAG+10L.png",
+      "price": "69000",
+      "currency": "KRW",
+      "available": null,
+      "url": "https://www.nike.com/kr/t/나이키-스윔-슬링-백10l-CZTnvUup/DV2704-010",
+      "createdAt": null,
+      "newUntil": null,
+      "source": "nike.com/kr (공식 사이트)",
+      "firstSeenAt": "2026-11-30T23:18:18.294Z",
+      "isNew": false,
+      "checkedAt": "2026-12-02T03:29:54.627Z"
+    },
+    {
+      "id": "nike_HV7044-010",
+      "brand": "나이키",
+      "name": "나이키 스윔 브레이커 에센셜 남성 9인치 브리프 라인드 발리 쇼츠",
+      "image": "https://static.nike.com/a/images/t_default/54bf4bc6-81a1-445c-a38b-2954228e5cde/NK+ESSENT+9+VOLLEY+SHORT.png",
+      "price": "79000",
+      "currency": "KRW",
+      "available": null,
+      "url": "https://www.nike.com/kr/t/나이키-스윔-브레이커-에센셜-남성-9인치-브리프-라인드-발리-쇼츠-2uukTKii/HV7044-010",
+      "createdAt": null,
+      "newUntil": null,
+      "source": "nike.com/kr (공식 사이트)",
+      "firstSeenAt": "2026-11-30T23:18:18.294Z",
+      "isNew": false,
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "nike_HV7048-410",
@@ -1930,7 +1946,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-01T06:04:54.727Z"
+      "checkedAt": "2026-12-02T03:29:54.627Z"
     },
     {
       "id": "keelow_207",
@@ -1943,7 +1959,7 @@
       "url": "https://keelow.co.kr/product/블러드-비기너-v백/207/",
       "createdAt": null,
       "source": "keelow.co.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:16:43.466Z",
+      "checkedAt": "2026-12-02T03:28:13.393Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -1958,7 +1974,7 @@
       "url": "https://keelow.co.kr/product/가랜드-수모/205/",
       "createdAt": null,
       "source": "keelow.co.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:16:44.540Z",
+      "checkedAt": "2026-12-02T03:28:14.353Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -1973,7 +1989,7 @@
       "url": "https://keelow.co.kr/product/호라이즌-비기너-v백/204/",
       "createdAt": null,
       "source": "keelow.co.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:16:45.697Z",
+      "checkedAt": "2026-12-02T03:28:15.383Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -1988,7 +2004,7 @@
       "url": "https://keelow.co.kr/product/크림슨-앰버-비기너-v백/203/",
       "createdAt": null,
       "source": "keelow.co.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:16:46.840Z",
+      "checkedAt": "2026-12-02T03:28:16.277Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2003,7 +2019,7 @@
       "url": "https://keelow.co.kr/product/아이올라이트-그린-비기너-v백/202/",
       "createdAt": null,
       "source": "keelow.co.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:16:47.939Z",
+      "checkedAt": "2026-12-02T03:28:17.204Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2018,7 +2034,7 @@
       "url": "https://keelow.co.kr/product/아이올라이트-그린-시그니처-v백/201/",
       "createdAt": null,
       "source": "keelow.co.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:16:48.892Z",
+      "checkedAt": "2026-12-02T03:28:18.182Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2033,7 +2049,7 @@
       "url": "https://keelow.co.kr/product/아이올라이트-블루-비기너-v백/200/",
       "createdAt": null,
       "source": "keelow.co.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:16:49.777Z",
+      "checkedAt": "2026-12-02T03:28:19.094Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2048,7 +2064,7 @@
       "url": "https://keelow.co.kr/product/아이올라이트-블루-시그니처-v백/199/",
       "createdAt": null,
       "source": "keelow.co.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:16:50.345Z",
+      "checkedAt": "2026-12-02T03:28:19.971Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2063,7 +2079,7 @@
       "url": "https://keelow.co.kr/product/아이올라이트-퍼플-비기너-v백/198/",
       "createdAt": null,
       "source": "keelow.co.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:16:50.910Z",
+      "checkedAt": "2026-12-02T03:28:20.893Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2078,7 +2094,7 @@
       "url": "https://keelow.co.kr/product/아쿠아-스윙-비기너-v백/197/",
       "createdAt": null,
       "source": "keelow.co.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:16:51.473Z",
+      "checkedAt": "2026-12-02T03:28:21.817Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2093,7 +2109,7 @@
       "url": "https://keelow.co.kr/product/아쿠아-스윙-시그니처-v백/196/",
       "createdAt": null,
       "source": "keelow.co.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:16:52.340Z",
+      "checkedAt": "2026-12-02T03:28:22.615Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2108,7 +2124,7 @@
       "url": "https://keelow.co.kr/product/인디고-도트-시그니처-v백/194/",
       "createdAt": null,
       "source": "keelow.co.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:16:52.904Z",
+      "checkedAt": "2026-12-02T03:28:23.497Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2123,7 +2139,7 @@
       "url": "https://keelow.co.kr/product/퍼플-베일-비기너-v백/193/",
       "createdAt": null,
       "source": "keelow.co.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:16:53.779Z",
+      "checkedAt": "2026-12-02T03:28:24.389Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2138,7 +2154,7 @@
       "url": "https://keelow.co.kr/product/퍼플-베일-시그니처-v백/192/",
       "createdAt": null,
       "source": "keelow.co.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:16:54.687Z",
+      "checkedAt": "2026-12-02T03:28:25.294Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2153,7 +2169,7 @@
       "url": "https://keelow.co.kr/product/블루붐-비기너-v백/191/",
       "createdAt": null,
       "source": "keelow.co.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:16:55.590Z",
+      "checkedAt": "2026-12-02T03:28:26.304Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2168,7 +2184,7 @@
       "url": "https://keelow.co.kr/product/레드붐-비기너-v백/189/",
       "createdAt": null,
       "source": "keelow.co.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:16:56.534Z",
+      "checkedAt": "2026-12-02T03:28:27.221Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2183,7 +2199,7 @@
       "url": "https://keelow.co.kr/product/비비드뮤-비기너-v백/188/",
       "createdAt": null,
       "source": "keelow.co.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:16:57.599Z",
+      "checkedAt": "2026-12-02T03:28:28.194Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2198,7 +2214,7 @@
       "url": "https://keelow.co.kr/product/빈스-블루밍-비기너-v백/187/",
       "createdAt": null,
       "source": "keelow.co.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:16:58.574Z",
+      "checkedAt": "2026-12-02T03:28:29.113Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2213,7 +2229,7 @@
       "url": "https://keelow.co.kr/product/스텔라-비기너-v백/186/",
       "createdAt": null,
       "source": "keelow.co.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:16:59.585Z",
+      "checkedAt": "2026-12-02T03:28:30.112Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2228,7 +2244,7 @@
       "url": "https://keelow.co.kr/product/빈스-블루밍-시그니처-v백/178/",
       "createdAt": null,
       "source": "keelow.co.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:00.550Z",
+      "checkedAt": "2026-12-02T03:28:31.086Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2243,7 +2259,7 @@
       "url": "https://keelow.co.kr/product/레드-플레임-멀티-크로스백/176/",
       "createdAt": null,
       "source": "keelow.co.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:01.438Z",
+      "checkedAt": "2026-12-02T03:28:31.992Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2258,7 +2274,7 @@
       "url": "https://keelow.co.kr/product/민트-하버-멀티-크로스백/173/",
       "createdAt": null,
       "source": "keelow.co.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:02.422Z",
+      "checkedAt": "2026-12-02T03:28:32.871Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2273,7 +2289,7 @@
       "url": "https://keelow.co.kr/product/민트-프레쉬-멀티-크로스백/172/",
       "createdAt": null,
       "source": "keelow.co.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:03.509Z",
+      "checkedAt": "2026-12-02T03:28:33.668Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2288,7 +2304,7 @@
       "url": "https://keelow.co.kr/product/네이비-브리즈-멀티-크로스백/171/",
       "createdAt": null,
       "source": "keelow.co.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:04.420Z",
+      "checkedAt": "2026-12-02T03:28:34.527Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2303,7 +2319,7 @@
       "url": "https://keelow.co.kr/product/네이비-세일러-멀티-크로스백/170/",
       "createdAt": null,
       "source": "keelow.co.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:05.314Z",
+      "checkedAt": "2026-12-02T03:28:35.317Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2318,7 +2334,7 @@
       "url": "https://keelow.co.kr/product/미드나잇-네이비-멀티-크로스백/169/",
       "createdAt": null,
       "source": "keelow.co.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:06.307Z",
+      "checkedAt": "2026-12-02T03:28:36.217Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2333,7 +2349,7 @@
       "url": "https://keelow.co.kr/product/씨티나이트-비기너-v백/168/",
       "createdAt": null,
       "source": "keelow.co.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:07.272Z",
+      "checkedAt": "2026-12-02T03:28:37.117Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2348,7 +2364,7 @@
       "url": "https://keelow.co.kr/product/윙네트-남성-숏사각/165/",
       "createdAt": null,
       "source": "keelow.co.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:08.223Z",
+      "checkedAt": "2026-12-02T03:28:38.030Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2363,7 +2379,7 @@
       "url": "https://keelow.co.kr/product/아이올라이트-민트-남성-숏사각/164/",
       "createdAt": null,
       "source": "keelow.co.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:09.230Z",
+      "checkedAt": "2026-12-02T03:28:38.996Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2378,7 +2394,7 @@
       "url": "https://keelow.co.kr/product/아이올라이트-퍼플-시그니처-v백/163/",
       "createdAt": null,
       "source": "keelow.co.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:09.792Z",
+      "checkedAt": "2026-12-02T03:28:39.962Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2393,7 +2409,7 @@
       "url": "https://keelow.co.kr/product/윙네트-시그니처-v백/162/",
       "createdAt": null,
       "source": "keelow.co.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:10.354Z",
+      "checkedAt": "2026-12-02T03:28:40.894Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2408,7 +2424,7 @@
       "url": "https://keelow.co.kr/product/윙네트-비기너-v백/161/",
       "createdAt": null,
       "source": "keelow.co.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:11.238Z",
+      "checkedAt": "2026-12-02T03:28:41.892Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2423,7 +2439,7 @@
       "url": "https://keelow.co.kr/product/아쿠아-라티스-비기너-v백/155/",
       "createdAt": null,
       "source": "keelow.co.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:11.798Z",
+      "checkedAt": "2026-12-02T03:28:42.880Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2438,7 +2454,7 @@
       "url": "https://keelow.co.kr/product/블루보드-비기너-v백/153/",
       "createdAt": null,
       "source": "keelow.co.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:12.858Z",
+      "checkedAt": "2026-12-02T03:28:43.930Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2453,7 +2469,7 @@
       "url": "https://keelow.co.kr/product/느와르-블라썸-비기너-v백/151/",
       "createdAt": null,
       "source": "keelow.co.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:13.890Z",
+      "checkedAt": "2026-12-02T03:28:44.833Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2468,7 +2484,7 @@
       "url": "https://keelow.co.kr/product/투-패스트-수모/149/",
       "createdAt": null,
       "source": "keelow.co.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:14.982Z",
+      "checkedAt": "2026-12-02T03:28:45.880Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2483,7 +2499,7 @@
       "url": "https://pooltime.kr/product/드림-여아-2부-폴리-스판/2275/",
       "createdAt": null,
       "source": "pooltime.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:16.725Z",
+      "checkedAt": "2026-12-02T03:28:47.959Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2498,7 +2514,7 @@
       "url": "https://pooltime.kr/product/도트래빗-아동공용-래쉬가드-상의-폴리-스판/2274/",
       "createdAt": null,
       "source": "pooltime.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:17.690Z",
+      "checkedAt": "2026-12-02T03:28:48.890Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2513,7 +2529,7 @@
       "url": "https://pooltime.kr/product/드림-아동공용-래쉬가드-상의-폴리-스판/2273/",
       "createdAt": null,
       "source": "pooltime.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:18.625Z",
+      "checkedAt": "2026-12-02T03:28:49.817Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2528,7 +2544,7 @@
       "url": "https://pooltime.kr/product/할로캣-아동공용-래쉬가드-상의-폴리-스판/2272/",
       "createdAt": null,
       "source": "pooltime.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:19.180Z",
+      "checkedAt": "2026-12-02T03:28:50.762Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2543,7 +2559,7 @@
       "url": "https://pooltime.kr/product/할로캣-남아-5부-폴리-스판/2270/",
       "createdAt": null,
       "source": "pooltime.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:19.729Z",
+      "checkedAt": "2026-12-02T03:28:51.696Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2558,7 +2574,7 @@
       "url": "https://pooltime.kr/product/도트래빗-여아-래쉬가드-올인원-폴리-스판/2268/",
       "createdAt": null,
       "source": "pooltime.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:20.677Z",
+      "checkedAt": "2026-12-02T03:28:52.710Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2573,7 +2589,7 @@
       "url": "https://pooltime.kr/product/도트래빗-여아-2부-폴리-스판/2267/",
       "createdAt": null,
       "source": "pooltime.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:21.624Z",
+      "checkedAt": "2026-12-02T03:28:53.673Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2588,7 +2604,7 @@
       "url": "https://pooltime.kr/product/할로캣-여아-2부-폴리-스판/2266/",
       "createdAt": null,
       "source": "pooltime.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:22.486Z",
+      "checkedAt": "2026-12-02T03:28:54.573Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2603,7 +2619,7 @@
       "url": "https://pooltime.kr/product/드림-여아-래쉬가드-올인원-폴리-스판/2265/",
       "createdAt": null,
       "source": "pooltime.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:23.421Z",
+      "checkedAt": "2026-12-02T03:28:55.530Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2618,7 +2634,7 @@
       "url": "https://pooltime.kr/product/할로캣-여아-래쉬가드-올인원-폴리-스판/2264/",
       "createdAt": null,
       "source": "pooltime.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:24.417Z",
+      "checkedAt": "2026-12-02T03:28:56.443Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2633,7 +2649,7 @@
       "url": "https://pooltime.kr/product/b급-수영복-남성/2253/",
       "createdAt": null,
       "source": "pooltime.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:25.442Z",
+      "checkedAt": "2026-12-02T03:28:57.431Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2648,7 +2664,7 @@
       "url": "https://pooltime.kr/product/b급-수영복-여성/2252/",
       "createdAt": null,
       "source": "pooltime.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:25.996Z",
+      "checkedAt": "2026-12-02T03:28:58.431Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2663,7 +2679,7 @@
       "url": "https://pooltime.kr/product/c급-수영복-남성/2251/",
       "createdAt": null,
       "source": "pooltime.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:26.954Z",
+      "checkedAt": "2026-12-02T03:28:59.493Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2678,7 +2694,7 @@
       "url": "https://pooltime.kr/product/c급-수영복-여성/2250/",
       "createdAt": null,
       "source": "pooltime.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:28.010Z",
+      "checkedAt": "2026-12-02T03:29:00.571Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2693,7 +2709,7 @@
       "url": "https://pooltime.kr/product/스노우스톰-숏사각-훈련용/2247/",
       "createdAt": null,
       "source": "pooltime.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:29.071Z",
+      "checkedAt": "2026-12-02T03:29:01.634Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2708,7 +2724,7 @@
       "url": "https://pooltime.kr/product/프로스트-숏사각-훈련용/2246/",
       "createdAt": null,
       "source": "pooltime.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:30.145Z",
+      "checkedAt": "2026-12-02T03:29:02.689Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2723,7 +2739,7 @@
       "url": "https://pooltime.kr/product/슈팅스타-메쉬수모/2244/",
       "createdAt": null,
       "source": "pooltime.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:31.124Z",
+      "checkedAt": "2026-12-02T03:29:03.664Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2738,7 +2754,7 @@
       "url": "https://pooltime.kr/product/스노우스톰-시그니처-타이-훈련용/2241/",
       "createdAt": null,
       "source": "pooltime.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:31.675Z",
+      "checkedAt": "2026-12-02T03:29:04.686Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2753,7 +2769,7 @@
       "url": "https://pooltime.kr/product/스노우스톰-시그니처-픽스드-훈련용/2240/",
       "createdAt": null,
       "source": "pooltime.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:32.729Z",
+      "checkedAt": "2026-12-02T03:29:05.767Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2768,7 +2784,7 @@
       "url": "https://pooltime.kr/product/프로스트-시그니처-타이-훈련용/2239/",
       "createdAt": null,
       "source": "pooltime.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:33.797Z",
+      "checkedAt": "2026-12-02T03:29:06.854Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2783,7 +2799,7 @@
       "url": "https://pooltime.kr/product/프로스트-시그니처-싱글-훈련용/2238/",
       "createdAt": null,
       "source": "pooltime.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:34.898Z",
+      "checkedAt": "2026-12-02T03:29:07.900Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2798,7 +2814,7 @@
       "url": "https://pooltime.kr/product/하트투스-블루-남아-5부-폴리-스판/2237/",
       "createdAt": null,
       "source": "pooltime.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:35.446Z",
+      "checkedAt": "2026-12-02T03:29:08.858Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2813,7 +2829,7 @@
       "url": "https://pooltime.kr/product/인투더풀-핑크-남아-5부-폴리-스판/2236/",
       "createdAt": null,
       "source": "pooltime.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:36.494Z",
+      "checkedAt": "2026-12-02T03:29:09.836Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2828,7 +2844,7 @@
       "url": "https://pooltime.kr/product/애플블로썸-남아-5부-폴리-스판/2235/",
       "createdAt": null,
       "source": "pooltime.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:37.464Z",
+      "checkedAt": "2026-12-02T03:29:10.793Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2843,7 +2859,7 @@
       "url": "https://pooltime.kr/product/위시매직-남아-5부-폴리-스판/2234/",
       "createdAt": null,
       "source": "pooltime.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:38.414Z",
+      "checkedAt": "2026-12-02T03:29:11.780Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2858,7 +2874,7 @@
       "url": "https://pooltime.kr/product/폴카댄스-블루-남아-5부-폴리-스판/2233/",
       "createdAt": null,
       "source": "pooltime.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:39.364Z",
+      "checkedAt": "2026-12-02T03:29:12.774Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2873,7 +2889,7 @@
       "url": "https://pooltime.kr/product/윈디데이-시그니처-타이-훈련용/2232/",
       "createdAt": null,
       "source": "pooltime.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:40.336Z",
+      "checkedAt": "2026-12-02T03:29:13.825Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2888,7 +2904,7 @@
       "url": "https://pooltime.kr/product/윈디데이-시그니처-싱글-훈련용/2231/",
       "createdAt": null,
       "source": "pooltime.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:40.884Z",
+      "checkedAt": "2026-12-02T03:29:14.745Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2903,7 +2919,7 @@
       "url": "https://pooltime.kr/product/자카드리본-주니어-로우컷-홀-폴리-스판/2230/",
       "createdAt": null,
       "source": "pooltime.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:41.806Z",
+      "checkedAt": "2026-12-02T03:29:15.673Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2918,7 +2934,7 @@
       "url": "https://pooltime.kr/product/해피구구-주니어-로우컷-홀-폴리-스판/2229/",
       "createdAt": null,
       "source": "pooltime.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:42.748Z",
+      "checkedAt": "2026-12-02T03:29:16.585Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2933,7 +2949,7 @@
       "url": "https://pooltime.kr/product/스윗베어-주니어-로우컷-홀-폴리-스판/2228/",
       "createdAt": null,
       "source": "pooltime.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:43.295Z",
+      "checkedAt": "2026-12-02T03:29:17.516Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2948,7 +2964,7 @@
       "url": "https://pooltime.kr/product/파파이드-주니어-로우컷-홀-폴리-스판/2227/",
       "createdAt": null,
       "source": "pooltime.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:43.843Z",
+      "checkedAt": "2026-12-02T03:29:18.511Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2963,7 +2979,7 @@
       "url": "https://pooltime.kr/product/체리토마토-핑크-주니어-로우컷-홀-폴리-스판/2226/",
       "createdAt": null,
       "source": "pooltime.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:44.392Z",
+      "checkedAt": "2026-12-02T03:29:19.434Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2978,7 +2994,7 @@
       "url": "https://pooltime.kr/product/터틀페이즐리-퍼플-주니어-로우컷-홀-폴리-스판/2225/",
       "createdAt": null,
       "source": "pooltime.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:44.946Z",
+      "checkedAt": "2026-12-02T03:29:20.406Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -2993,7 +3009,7 @@
       "url": "https://pooltime.kr/product/바당메아리-주니어-로우컷-홀-폴리-스판/2224/",
       "createdAt": null,
       "source": "pooltime.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:45.961Z",
+      "checkedAt": "2026-12-02T03:29:21.530Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -3008,7 +3024,7 @@
       "url": "https://pooltime.kr/product/하트투스-핑크-주니어-로우컷-홀-폴리-스판/2223/",
       "createdAt": null,
       "source": "pooltime.kr (공식몰)",
-      "checkedAt": "2026-11-30T23:17:47.013Z",
+      "checkedAt": "2026-12-02T03:29:22.488Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -3023,7 +3039,7 @@
       "url": "https://lemangokorea.com/product/샤인-웨이브-bk6459/10454/",
       "createdAt": null,
       "source": "lemangokorea.com (공식몰)",
-      "checkedAt": "2026-11-30T23:17:48.439Z",
+      "checkedAt": "2026-12-02T03:29:24.218Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -3038,7 +3054,7 @@
       "url": "https://lemangokorea.com/product/샤인-웨이브-hp6454/10452/",
       "createdAt": null,
       "source": "lemangokorea.com (공식몰)",
-      "checkedAt": "2026-11-30T23:17:49.305Z",
+      "checkedAt": "2026-12-02T03:29:25.056Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -3053,7 +3069,7 @@
       "url": "https://lemangokorea.com/product/샤인-웨이브-pr6455/10451/",
       "createdAt": null,
       "source": "lemangokorea.com (공식몰)",
-      "checkedAt": "2026-11-30T23:17:50.150Z",
+      "checkedAt": "2026-12-02T03:29:25.883Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -3068,7 +3084,7 @@
       "url": "https://lemangokorea.com/product/샤인-웨이브-ow6456/10450/",
       "createdAt": null,
       "source": "lemangokorea.com (공식몰)",
-      "checkedAt": "2026-11-30T23:17:50.987Z",
+      "checkedAt": "2026-12-02T03:29:26.744Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -3083,7 +3099,7 @@
       "url": "https://lemangokorea.com/product/샤인-웨이브-gd6457/10449/",
       "createdAt": null,
       "source": "lemangokorea.com (공식몰)",
-      "checkedAt": "2026-11-30T23:17:51.828Z",
+      "checkedAt": "2026-12-02T03:29:27.582Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -3098,7 +3114,7 @@
       "url": "https://lemangokorea.com/product/구미-케이스-블루핑크6407/10448/",
       "createdAt": null,
       "source": "lemangokorea.com (공식몰)",
-      "checkedAt": "2026-11-30T23:17:52.708Z",
+      "checkedAt": "2026-12-02T03:29:28.437Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -3113,7 +3129,7 @@
       "url": "https://lemangokorea.com/product/구미-케이스-옐로우민트6408/10447/",
       "createdAt": null,
       "source": "lemangokorea.com (공식몰)",
-      "checkedAt": "2026-11-30T23:17:53.566Z",
+      "checkedAt": "2026-12-02T03:29:29.226Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -3128,7 +3144,7 @@
       "url": "https://lemangokorea.com/product/구미-케이스-핑크-pk6409/10446/",
       "createdAt": null,
       "source": "lemangokorea.com (공식몰)",
-      "checkedAt": "2026-11-30T23:17:54.427Z",
+      "checkedAt": "2026-12-02T03:29:30.069Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -3143,7 +3159,7 @@
       "url": "https://lemangokorea.com/product/구미-케이스-블랙-bk6410/10445/",
       "createdAt": null,
       "source": "lemangokorea.com (공식몰)",
-      "checkedAt": "2026-11-30T23:17:55.315Z",
+      "checkedAt": "2026-12-02T03:29:30.927Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -3158,7 +3174,7 @@
       "url": "https://lemangokorea.com/product/구미-케이스-민트-mt6411/10444/",
       "createdAt": null,
       "source": "lemangokorea.com (공식몰)",
-      "checkedAt": "2026-11-30T23:17:56.183Z",
+      "checkedAt": "2026-12-02T03:29:31.789Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -3173,7 +3189,7 @@
       "url": "https://lemangokorea.com/product/구미-케이스-옐로우-yl6412/10443/",
       "createdAt": null,
       "source": "lemangokorea.com (공식몰)",
-      "checkedAt": "2026-11-30T23:17:57.036Z",
+      "checkedAt": "2026-12-02T03:29:32.641Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -3188,7 +3204,7 @@
       "url": "https://lemangokorea.com/product/dmc-엘리트-맥스-블랙-bk6415/9457/",
       "createdAt": null,
       "source": "lemangokorea.com (공식몰)",
-      "checkedAt": "2026-11-30T23:17:57.906Z",
+      "checkedAt": "2026-12-02T03:29:33.505Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -3203,7 +3219,7 @@
       "url": "https://lemangokorea.com/product/dmc-엘리트-맥스-화이트-wh6414/9456/",
       "createdAt": null,
       "source": "lemangokorea.com (공식몰)",
-      "checkedAt": "2026-11-30T23:17:58.456Z",
+      "checkedAt": "2026-12-02T03:29:34.387Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -3218,7 +3234,7 @@
       "url": "https://lemangokorea.com/product/dmc-엘리트-맥스-퍼플-pr6413/9455/",
       "createdAt": null,
       "source": "lemangokorea.com (공식몰)",
-      "checkedAt": "2026-11-30T23:17:59.331Z",
+      "checkedAt": "2026-12-02T03:29:35.192Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -3233,7 +3249,7 @@
       "url": "https://lemangokorea.com/product/블루밍-나잇-pr6413/9454/",
       "createdAt": null,
       "source": "lemangokorea.com (공식몰)",
-      "checkedAt": "2026-11-30T23:18:00.231Z",
+      "checkedAt": "2026-12-02T03:29:36.048Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -3248,7 +3264,7 @@
       "url": "https://lemangokorea.com/product/플라워-아가일-nv6414/9449/",
       "createdAt": null,
       "source": "lemangokorea.com (공식몰)",
-      "checkedAt": "2026-11-30T23:18:01.103Z",
+      "checkedAt": "2026-12-02T03:29:36.910Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -3263,7 +3279,7 @@
       "url": "https://lemangokorea.com/product/빈티지-로즈-lp6400/9448/",
       "createdAt": null,
       "source": "lemangokorea.com (공식몰)",
-      "checkedAt": "2026-11-30T23:18:02.037Z",
+      "checkedAt": "2026-12-02T03:29:37.788Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -3278,7 +3294,7 @@
       "url": "https://lemangokorea.com/product/로즈-메디나-hp6402/9447/",
       "createdAt": null,
       "source": "lemangokorea.com (공식몰)",
-      "checkedAt": "2026-11-30T23:18:02.938Z",
+      "checkedAt": "2026-12-02T03:29:38.667Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -3293,7 +3309,7 @@
       "url": "https://lemangokorea.com/product/라일락-글로우-lv6401/9446/",
       "createdAt": null,
       "source": "lemangokorea.com (공식몰)",
-      "checkedAt": "2026-11-30T23:18:03.853Z",
+      "checkedAt": "2026-12-02T03:29:39.552Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -3308,7 +3324,7 @@
       "url": "https://lemangokorea.com/product/미드나잇-레오-ch6405/9445/",
       "createdAt": null,
       "source": "lemangokorea.com (공식몰)",
-      "checkedAt": "2026-11-30T23:18:04.733Z",
+      "checkedAt": "2026-12-02T03:29:40.415Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -3323,7 +3339,7 @@
       "url": "https://lemangokorea.com/product/로지-레오-lp6406/9444/",
       "createdAt": null,
       "source": "lemangokorea.com (공식몰)",
-      "checkedAt": "2026-11-30T23:18:05.589Z",
+      "checkedAt": "2026-12-02T03:29:41.294Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -3338,7 +3354,7 @@
       "url": "https://lemangokorea.com/product/젤리지-블루-na6407/9443/",
       "createdAt": null,
       "source": "lemangokorea.com (공식몰)",
-      "checkedAt": "2026-11-30T23:18:06.478Z",
+      "checkedAt": "2026-12-02T03:29:42.095Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -3353,7 +3369,7 @@
       "url": "https://lemangokorea.com/product/로즈-핑크-타일-lp6408/9442/",
       "createdAt": null,
       "source": "lemangokorea.com (공식몰)",
-      "checkedAt": "2026-11-30T23:18:07.034Z",
+      "checkedAt": "2026-12-02T03:29:42.972Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -3368,7 +3384,7 @@
       "url": "https://lemangokorea.com/product/브라운-체크-br6409/9441/",
       "createdAt": null,
       "source": "lemangokorea.com (공식몰)",
-      "checkedAt": "2026-11-30T23:18:07.943Z",
+      "checkedAt": "2026-12-02T03:29:43.844Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -3383,7 +3399,7 @@
       "url": "https://lemangokorea.com/product/모자이코-cl6410/9440/",
       "createdAt": null,
       "source": "lemangokorea.com (공식몰)",
-      "checkedAt": "2026-11-30T23:18:08.847Z",
+      "checkedAt": "2026-12-02T03:29:44.727Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -3398,7 +3414,7 @@
       "url": "https://lemangokorea.com/product/트위드-네이비-dp6411/9439/",
       "createdAt": null,
       "source": "lemangokorea.com (공식몰)",
-      "checkedAt": "2026-11-30T23:18:09.400Z",
+      "checkedAt": "2026-12-02T03:29:45.610Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -3413,7 +3429,7 @@
       "url": "https://lemangokorea.com/product/샌드-블룸-lv6412/9438/",
       "createdAt": null,
       "source": "lemangokorea.com (공식몰)",
-      "checkedAt": "2026-11-30T23:18:10.281Z",
+      "checkedAt": "2026-12-02T03:29:46.502Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -3428,7 +3444,7 @@
       "url": "https://lemangokorea.com/product/베이직-키즈-패브릭-캡-네이비/9369/",
       "createdAt": null,
       "source": "lemangokorea.com (공식몰)",
-      "checkedAt": "2026-11-30T23:18:11.147Z",
+      "checkedAt": "2026-12-02T03:29:47.493Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -3443,7 +3459,7 @@
       "url": "https://lemangokorea.com/product/클리어-메쉬-백-블랙-bk6405/9361/",
       "createdAt": null,
       "source": "lemangokorea.com (공식몰)",
-      "checkedAt": "2026-11-30T23:18:11.939Z",
+      "checkedAt": "2026-12-02T03:29:48.341Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -3458,7 +3474,7 @@
       "url": "https://lemangokorea.com/product/클리어-메쉬-백-핑크-6406/9360/",
       "createdAt": null,
       "source": "lemangokorea.com (공식몰)",
-      "checkedAt": "2026-11-30T23:18:12.781Z",
+      "checkedAt": "2026-12-02T03:29:49.132Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -3473,7 +3489,7 @@
       "url": "https://lemangokorea.com/product/리니어-스트라이크-미러-스위밍-고글-블루6023-노패킹/9359/",
       "createdAt": null,
       "source": "lemangokorea.com (공식몰)",
-      "checkedAt": "2026-11-30T23:18:13.641Z",
+      "checkedAt": "2026-12-02T03:29:49.990Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -3488,7 +3504,7 @@
       "url": "https://lemangokorea.com/product/리니어-스트라이크-미러-스위밍-고글-딥블루6022-노패킹/9358/",
       "createdAt": null,
       "source": "lemangokorea.com (공식몰)",
-      "checkedAt": "2026-11-30T23:18:14.492Z",
+      "checkedAt": "2026-12-02T03:29:50.829Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -3503,7 +3519,7 @@
       "url": "https://lemangokorea.com/product/리니어-스트라이크-미러-스위밍-고글-블랙6021-노패킹/9357/",
       "createdAt": null,
       "source": "lemangokorea.com (공식몰)",
-      "checkedAt": "2026-11-30T23:18:15.362Z",
+      "checkedAt": "2026-12-02T03:29:51.694Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -3518,7 +3534,7 @@
       "url": "https://lemangokorea.com/product/리니어-스트라이크-레인보우미러-스위밍-고글-클리어6020-노패킹/9356/",
       "createdAt": null,
       "source": "lemangokorea.com (공식몰)",
-      "checkedAt": "2026-11-30T23:18:16.222Z",
+      "checkedAt": "2026-12-02T03:29:52.551Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -3533,7 +3549,7 @@
       "url": "https://lemangokorea.com/product/리니어-스트라이크-레인보우미러-스위밍-고글-그레이6019-노패킹/9355/",
       "createdAt": null,
       "source": "lemangokorea.com (공식몰)",
-      "checkedAt": "2026-11-30T23:18:17.078Z",
+      "checkedAt": "2026-12-02T03:29:53.418Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     },
@@ -3548,7 +3564,7 @@
       "url": "https://lemangokorea.com/product/리니어-스트라이크-레인보우미러-스위밍-고글-퍼플6018-노패킹/9354/",
       "createdAt": null,
       "source": "lemangokorea.com (공식몰)",
-      "checkedAt": "2026-11-30T23:18:17.942Z",
+      "checkedAt": "2026-12-02T03:29:54.278Z",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false
     }
