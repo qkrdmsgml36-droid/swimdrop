@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T00:37:24.535Z",
+  "updatedAt": "2026-12-07T08:56:08.554Z",
   "brands": [
     {
       "key": "jolyn",
@@ -27,9 +27,9 @@
       "url": "https://www.nike.com/kr/",
       "source": "nike.com/kr (공식 사이트)",
       "status": "live",
-      "count": 47,
+      "count": 43,
       "baselineAt": "2026-11-30T23:23:08.036Z",
-      "message": "47개 상품 자동 수집"
+      "message": "43개 상품 자동 수집"
     },
     {
       "key": "keelow",
@@ -76,7 +76,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_15260644016301",
@@ -91,7 +91,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_15260641820845",
@@ -106,7 +106,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_15253952364717",
@@ -121,7 +121,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_15253083193517",
@@ -136,7 +136,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_15253067890861",
@@ -151,7 +151,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_15244352979117",
@@ -166,7 +166,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_15244342198445",
@@ -181,7 +181,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_15244201558189",
@@ -196,7 +196,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_15244189204653",
@@ -211,7 +211,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_15244134482093",
@@ -226,7 +226,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_15244121309357",
@@ -241,7 +241,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_15244046860461",
@@ -256,7 +256,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_15244037030061",
@@ -271,7 +271,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_15243982471341",
@@ -286,7 +286,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_15243961630893",
@@ -301,7 +301,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_15243856969901",
@@ -316,7 +316,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_15243849334957",
@@ -331,7 +331,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_15243501928621",
@@ -346,7 +346,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_15243492589741",
@@ -361,7 +361,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_15243449893037",
@@ -376,7 +376,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_15243446321325",
@@ -391,7 +391,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_15243413553325",
@@ -406,7 +406,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_15243403853997",
@@ -421,7 +421,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_15221192622253",
@@ -436,7 +436,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_15221191278765",
@@ -451,7 +451,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_15217130209453",
@@ -466,7 +466,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_15217129947309",
@@ -481,7 +481,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_15217129291949",
@@ -496,7 +496,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_15209141764269",
@@ -511,7 +511,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_10321680269485",
@@ -526,7 +526,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_10321680203949",
@@ -541,7 +541,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_10321680171181",
@@ -556,7 +556,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_10321680138413",
@@ -571,7 +571,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_10321680105645",
@@ -586,7 +586,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_10321680072877",
@@ -601,7 +601,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_10321680040109",
@@ -616,7 +616,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_10321680007341",
@@ -631,7 +631,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_10321679974573",
@@ -646,7 +646,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_10321679843501",
@@ -661,7 +661,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_10321679810733",
@@ -676,7 +676,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_10321679777965",
@@ -691,7 +691,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_10321679745197",
@@ -706,7 +706,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_10321679712429",
@@ -721,7 +721,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_10321679679661",
@@ -736,7 +736,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_10321679646893",
@@ -751,7 +751,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_10321679614125",
@@ -766,7 +766,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jolyn_10321679581357",
@@ -781,7 +781,7 @@
       "source": "jolyn.com (글로벌 공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jadeswim_7639451959363",
@@ -796,7 +796,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jadeswim_7548872654915",
@@ -811,7 +811,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jadeswim_7548833202243",
@@ -826,7 +826,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-12-05T18:24:16.445Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jadeswim_7548824453187",
@@ -841,7 +841,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jadeswim_7546692829251",
@@ -856,7 +856,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jadeswim_7546689060931",
@@ -871,7 +871,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jadeswim_7546230112323",
@@ -886,7 +886,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jadeswim_7546223788099",
@@ -901,7 +901,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jadeswim_7546193870915",
@@ -916,7 +916,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jadeswim_7385449168963",
@@ -931,7 +931,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-12-05T18:24:16.445Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jadeswim_7385440714819",
@@ -946,7 +946,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jadeswim_7385437208643",
@@ -961,7 +961,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-12-05T18:24:16.445Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jadeswim_7385414926403",
@@ -976,7 +976,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jadeswim_7333340348483",
@@ -991,7 +991,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jadeswim_7333320327235",
@@ -1006,7 +1006,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jadeswim_6894424817731",
@@ -1021,7 +1021,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jadeswim_6800453632067",
@@ -1036,7 +1036,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jadeswim_6787664871491",
@@ -1051,7 +1051,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jadeswim_6781889085507",
@@ -1066,7 +1066,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jadeswim_6662847004739",
@@ -1081,7 +1081,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jadeswim_4584347238467",
@@ -1096,7 +1096,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jadeswim_4584327020611",
@@ -1111,7 +1111,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jadeswim_4583144849475",
@@ -1126,7 +1126,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jadeswim_4583139344451",
@@ -1141,7 +1141,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jadeswim_4583136788547",
@@ -1156,7 +1156,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jadeswim_4583133741123",
@@ -1171,7 +1171,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jadeswim_4583102545987",
@@ -1186,7 +1186,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jadeswim_4583071875139",
@@ -1201,7 +1201,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jadeswim_4583067942979",
@@ -1216,7 +1216,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jadeswim_4582600540227",
@@ -1231,7 +1231,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jadeswim_4582536249411",
@@ -1246,7 +1246,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jadeswim_4582459539523",
@@ -1261,7 +1261,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jadeswim_4582450987075",
@@ -1276,7 +1276,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jadeswim_4582440632387",
@@ -1291,7 +1291,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jadeswim_4582428803139",
@@ -1306,7 +1306,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jadeswim_4501370732611",
@@ -1321,7 +1321,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jadeswim_4411504394307",
@@ -1336,7 +1336,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "jadeswim_4389482364995",
@@ -1351,7 +1351,7 @@
       "source": "jadeswim.com (공식몰)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "nike_IQ7988-241",
@@ -1367,7 +1367,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-12-02T03:29:54.627Z",
       "isNew": true,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "nike_IQ7742-452",
@@ -1383,7 +1383,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-12-04T22:44:02.637Z",
       "isNew": true,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "nike_CZ2372-010",
@@ -1399,7 +1399,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "nike_HV7105-010",
@@ -1415,7 +1415,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "nike_IQ7784-010",
@@ -1431,7 +1431,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "nike_IQ7995-649",
@@ -1447,7 +1447,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "nike_IQ7751-012",
@@ -1463,7 +1463,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "nike_IQ7829-100",
@@ -1479,7 +1479,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "nike_IQ7806-100",
@@ -1495,7 +1495,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "nike_IQ7784-100",
@@ -1511,7 +1511,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-12-03T03:04:55.910Z",
       "isNew": true,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "nike_IQ7995-010",
@@ -1527,7 +1527,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "nike_IQ7814-452",
@@ -1543,7 +1543,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "nike_IQ7794-657",
@@ -1559,7 +1559,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "nike_IQ7940-657",
@@ -1575,7 +1575,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "nike_IQ7815-010",
@@ -1591,7 +1591,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "nike_IU1271-452",
@@ -1607,7 +1607,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "nike_IQ7768-497",
@@ -1623,23 +1623,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
-    },
-    {
-      "id": "nike_HV8596-522",
-      "brand": "나이키",
-      "name": "나이키 스윔 고글 케이스",
-      "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/304b8cd6-4853-4a1a-be16-4374b7929b14/NIKE+GOGGLE+CASE.png",
-      "price": "39000",
-      "currency": "KRW",
-      "available": null,
-      "url": "https://www.nike.com/kr/t/나이키-수경-케이스-57bR17dh/HV8596-522",
-      "createdAt": null,
-      "newUntil": null,
-      "source": "nike.com/kr (공식 사이트)",
-      "firstSeenAt": "2026-11-30T23:18:18.294Z",
-      "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "nike_IQ7742-010",
@@ -1655,7 +1639,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "nike_IQ7795-365",
@@ -1671,7 +1655,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "nike_DM3772-010",
@@ -1687,7 +1671,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "nike_DX6115-010",
@@ -1703,7 +1687,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "nike_IQ7995-337",
@@ -1719,7 +1703,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "nike_IQ7716-569",
@@ -1735,359 +1719,7 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
-    },
-    {
-      "id": "nike_HV8596-010",
-      "brand": "나이키",
-      "name": "나이키 스윔 고글 케이스",
-      "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/e98bdc67-f6f3-4564-8c30-3b9a86e7f10e/NIKE+GOGGLE+CASE.png",
-      "price": "39000",
-      "currency": "KRW",
-      "available": null,
-      "url": "https://www.nike.com/kr/t/나이키-수경-케이스-57bR17dh/HV8596-010",
-      "createdAt": null,
-      "newUntil": null,
-      "source": "nike.com/kr (공식 사이트)",
-      "firstSeenAt": "2026-12-04T15:18:21.731Z",
-      "isNew": true,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
-    },
-    {
-      "id": "nike_HV8596-412",
-      "brand": "나이키",
-      "name": "나이키 스윔 고글 케이스",
-      "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/d3945199-9d12-4326-9594-3f9a8597bbd6/NIKE+GOGGLE+CASE.png",
-      "price": "39000",
-      "currency": "KRW",
-      "available": null,
-      "url": "https://www.nike.com/kr/t/나이키-수경-케이스-57bR17dh/HV8596-412",
-      "createdAt": null,
-      "newUntil": null,
-      "source": "nike.com/kr (공식 사이트)",
-      "firstSeenAt": "2026-12-04T15:18:21.731Z",
-      "isNew": true,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
-    },
-    {
-      "id": "nike_HV8596-515",
-      "brand": "나이키",
-      "name": "나이키 스윔 고글 케이스",
-      "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/7b2a280f-c0fc-47ec-96c7-ae8464e30fbc/NIKE+GOGGLE+CASE.png",
-      "price": "39000",
-      "currency": "KRW",
-      "available": null,
-      "url": "https://www.nike.com/kr/t/나이키-수경-케이스-57bR17dh/HV8596-515",
-      "createdAt": null,
-      "newUntil": null,
-      "source": "nike.com/kr (공식 사이트)",
-      "firstSeenAt": "2026-12-04T15:18:21.731Z",
-      "isNew": true,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
-    },
-    {
-      "id": "nike_DV2704-010",
-      "brand": "나이키",
-      "name": "나이키 스윔 슬링 백(10L)",
-      "image": "https://static.nike.com/a/images/t_default/027a87e1-911f-4f70-8c78-23128005b586/NIKE+MESH+SLING+BAG+10L.png",
-      "price": "69000",
-      "currency": "KRW",
-      "available": null,
-      "url": "https://www.nike.com/kr/t/나이키-스윔-슬링-백10l-CZTnvUup/DV2704-010",
-      "createdAt": null,
-      "newUntil": null,
-      "source": "nike.com/kr (공식 사이트)",
-      "firstSeenAt": "2026-11-30T23:18:18.294Z",
-      "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
-    },
-    {
-      "id": "nike_DV0136-539",
-      "brand": "나이키",
-      "name": "나이키 로커 이리데슨트 수영 백",
-      "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/d0d94602-2b65-4ccd-b3b4-85b6851001ab/NIKE+SOLID+IRDSCNT+LCKR+BAG+3L.png",
-      "price": "59000",
-      "currency": "KRW",
-      "available": null,
-      "url": "https://www.nike.com/kr/t/나이키-로커-이리데슨트-수영-백-wXabTzjB/DV0136-539",
-      "createdAt": null,
-      "newUntil": null,
-      "source": "nike.com/kr (공식 사이트)",
-      "firstSeenAt": "2026-11-30T23:18:18.294Z",
-      "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
-    },
-    {
-      "id": "nike_DV0136-739",
-      "brand": "나이키",
-      "name": "나이키 로커 이리데슨트 수영 백",
-      "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/e14511e8-693f-41e3-b5dc-cc6622f7ce94/NIKE+SOLID+IRDSCNT+LCKR+BAG+3L.png",
-      "price": "59000",
-      "currency": "KRW",
-      "available": null,
-      "url": "https://www.nike.com/kr/t/나이키-로커-이리데슨트-수영-백-wXabTzjB/DV0136-739",
-      "createdAt": null,
-      "newUntil": null,
-      "source": "nike.com/kr (공식 사이트)",
-      "firstSeenAt": "2026-12-03T03:04:55.910Z",
-      "isNew": true,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
-    },
-    {
-      "id": "nike_HV7048-410",
-      "brand": "나이키",
-      "name": "나이키 스윔 브레이커 에센셜 남성 5인치 브리프 라인드 발리 쇼츠",
-      "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/c4ff2ed6-2f55-4119-b876-6a8636705f8f/NK+ESSENT+5+VOLLEY+SHORT.png",
-      "price": "79000",
-      "currency": "KRW",
-      "available": null,
-      "url": "https://www.nike.com/kr/t/나이키-스윔-브레이커-에센셜-남성-5인치-브리프-라인드-발리-쇼츠-t18Gu60t/HV7048-410",
-      "createdAt": null,
-      "newUntil": null,
-      "source": "nike.com/kr (공식 사이트)",
-      "firstSeenAt": "2026-11-30T23:18:18.294Z",
-      "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
-    },
-    {
-      "id": "nike_DX6115-410",
-      "brand": "나이키",
-      "name": "나이키 스윔 하이드로가드 에센셜 남성 드라이 핏 UV 긴팔 후드 탑",
-      "image": "https://static.nike.com/a/images/t_default/ed1a2a76-a477-42a6-b001-34ce287af472/NK+HEATHER+LNG+SLV+HOOD+HYDRO.png",
-      "price": "84100",
-      "currency": "KRW",
-      "available": null,
-      "url": "https://www.nike.com/kr/t/나이키-스윔-하이드로가드-에센셜-남성-드라이-핏-uv-긴팔-후드-탑-lQUNgsUg/DX6115-410",
-      "createdAt": null,
-      "newUntil": null,
-      "source": "nike.com/kr (공식 사이트)",
-      "firstSeenAt": "2026-11-30T23:18:18.294Z",
-      "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
-    },
-    {
-      "id": "nike_DX6115-073",
-      "brand": "나이키",
-      "name": "나이키 스윔 하이드로가드 에센셜 남성 드라이 핏 UV 긴팔 후드 탑",
-      "image": "https://static.nike.com/a/images/t_default/e42bdf99-5d49-4d37-b352-7cf12718d2f7/NK+HEATHER+LNG+SLV+HOOD+HYDRO.png",
-      "price": "99000",
-      "currency": "KRW",
-      "available": null,
-      "url": "https://www.nike.com/kr/t/나이키-스윔-하이드로가드-에센셜-남성-드라이-핏-uv-긴팔-후드-탑-lQUNgsUg/DX6115-073",
-      "createdAt": null,
-      "newUntil": null,
-      "source": "nike.com/kr (공식 사이트)",
-      "firstSeenAt": "2026-11-30T23:18:18.294Z",
-      "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
-    },
-    {
-      "id": "nike_DM3768-100",
-      "brand": "나이키",
-      "name": "나이키 스윔 하이드로가드 에센셜 남성 드라이 핏 UV 긴팔 탑",
-      "image": "https://static.nike.com/a/images/t_default/20663e57-48e3-4b3e-8d93-5f43a4059566/NK+ESSENTIAL+LONG+SLV+HYDRO.png",
-      "price": "75600",
-      "currency": "KRW",
-      "available": null,
-      "url": "https://www.nike.com/kr/t/나이키-스윔-하이드로가드-에센셜-남성-드라이-핏-uv-긴팔-탑-ewW4hn0J/DM3768-100",
-      "createdAt": null,
-      "newUntil": null,
-      "source": "nike.com/kr (공식 사이트)",
-      "firstSeenAt": "2026-11-30T23:18:18.294Z",
-      "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
-    },
-    {
-      "id": "nike_DO8951-001",
-      "brand": "나이키",
-      "name": "ACG 에어 데슈츠+ 샌들",
-      "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/d7a785a1-713a-4d03-8532-a361c6572f59/ACG+AIR+DESCHUTZ%2B.png",
-      "price": "84100",
-      "currency": "KRW",
-      "available": null,
-      "url": "https://www.nike.com/kr/t/acg-에어-데슈츠-샌들-iQExmtCM/DO8951-001",
-      "createdAt": null,
-      "newUntil": null,
-      "source": "nike.com/kr (공식 사이트)",
-      "firstSeenAt": "2026-11-30T23:18:18.294Z",
-      "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
-    },
-    {
-      "id": "nike_CZ2372-100",
-      "brand": "나이키",
-      "name": "나이키 스윔 하이드로가드 여성 드라이 핏 UV 긴팔 탑",
-      "image": "https://static.nike.com/a/images/t_default/c22b1974-b932-4c31-aa6c-407ca7d0ba41/NK+ESS+LS+HYDRO.png",
-      "price": "75600",
-      "currency": "KRW",
-      "available": null,
-      "url": "https://www.nike.com/kr/t/나이키-스윔-하이드로가드-여성-드라이-핏-uv-긴팔-탑-7PAy1Kg5/CZ2372-100",
-      "createdAt": null,
-      "newUntil": null,
-      "source": "nike.com/kr (공식 사이트)",
-      "firstSeenAt": "2026-11-30T23:18:18.294Z",
-      "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
-    },
-    {
-      "id": "nike_DM3770-010",
-      "brand": "나이키",
-      "name": "나이키 스윔 하이드로가드 에센셜 남성 민소매 탑",
-      "image": "https://static.nike.com/a/images/t_default/95d7e89a-b1b9-4c5c-a57c-7252a0bee58d/NK+HEATER++SLVLESS+HYDRO.png",
-      "price": "50100",
-      "currency": "KRW",
-      "available": null,
-      "url": "https://www.nike.com/kr/t/나이키-스윔-하이드로가드-에센셜-남성-민소매-탑-d3ybclOU/DM3770-010",
-      "createdAt": null,
-      "newUntil": null,
-      "source": "nike.com/kr (공식 사이트)",
-      "firstSeenAt": "2026-11-30T23:18:18.294Z",
-      "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
-    },
-    {
-      "id": "nike_DM3765-100",
-      "brand": "나이키",
-      "name": "나이키 스윔 하이드로가드 에센셜 남성 드라이 핏 UV 반팔 탑",
-      "image": "https://static.nike.com/a/images/t_default/05a8977b-8f7e-4292-bdf4-e5b62e3d4294/NK+ESSENTIAL+SHORT+SLV+HYDRO.png",
-      "price": "67100",
-      "currency": "KRW",
-      "available": null,
-      "url": "https://www.nike.com/kr/t/나이키-스윔-하이드로가드-에센셜-남성-드라이-핏-uv-반팔-탑-bCUiroFS/DM3765-100",
-      "createdAt": null,
-      "newUntil": null,
-      "source": "nike.com/kr (공식 사이트)",
-      "firstSeenAt": "2026-11-30T23:18:18.294Z",
-      "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
-    },
-    {
-      "id": "nike_DM3765-410",
-      "brand": "나이키",
-      "name": "나이키 스윔 하이드로가드 에센셜 남성 드라이 핏 UV 반팔 탑",
-      "image": "https://static.nike.com/a/images/t_default/471929d1-aa2e-4ba5-b888-ddf282798899/NK+ESSENTIAL+SHORT+SLV+HYDRO.png",
-      "price": "79000",
-      "currency": "KRW",
-      "available": null,
-      "url": "https://www.nike.com/kr/t/나이키-스윔-하이드로가드-에센셜-남성-드라이-핏-uv-반팔-탑-bCUiroFS/DM3765-410",
-      "createdAt": null,
-      "newUntil": null,
-      "source": "nike.com/kr (공식 사이트)",
-      "firstSeenAt": "2026-11-30T23:18:18.294Z",
-      "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
-    },
-    {
-      "id": "nike_HV8593-012",
-      "brand": "나이키",
-      "name": "나이키 스윔 스윔 타월",
-      "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/69ff36f8-a136-4e51-946d-daa141701e64/NIKE+SWIM+TOWEL.png",
-      "price": "39000",
-      "currency": "KRW",
-      "available": null,
-      "url": "https://www.nike.com/kr/t/나이키-스윔-스윔-타월-kkFlVfk4/HV8593-012",
-      "createdAt": null,
-      "newUntil": null,
-      "source": "nike.com/kr (공식 사이트)",
-      "firstSeenAt": "2026-11-30T23:18:18.294Z",
-      "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
-    },
-    {
-      "id": "nike_HV8593-406",
-      "brand": "나이키",
-      "name": "나이키 스윔 스윔 타월",
-      "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/515b7655-9ff3-4ee5-a5b1-a99475f6b48d/NIKE+SWIM+TOWEL.png",
-      "price": "39000",
-      "currency": "KRW",
-      "available": null,
-      "url": "https://www.nike.com/kr/t/나이키-스윔-스윔-타월-kkFlVfk4/HV8593-406",
-      "createdAt": null,
-      "newUntil": null,
-      "source": "nike.com/kr (공식 사이트)",
-      "firstSeenAt": "2026-11-30T23:18:18.294Z",
-      "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
-    },
-    {
-      "id": "nike_HV8593-645",
-      "brand": "나이키",
-      "name": "나이키 스윔 스윔 타월",
-      "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/c57b4d65-8bbb-429e-80c8-b5df8a84700d/NIKE+SWIM+TOWEL.png",
-      "price": "39000",
-      "currency": "KRW",
-      "available": null,
-      "url": "https://www.nike.com/kr/t/나이키-스윔-스윔-타월-kkFlVfk4/HV8593-645",
-      "createdAt": null,
-      "newUntil": null,
-      "source": "nike.com/kr (공식 사이트)",
-      "firstSeenAt": "2026-12-03T03:04:55.910Z",
-      "isNew": true,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
-    },
-    {
-      "id": "nike_DM3745-010",
-      "brand": "나이키",
-      "name": "나이키 스윔 에포트리스 에센셜 여성 보드쇼츠",
-      "image": "https://static.nike.com/a/images/t_default/396e0ffc-6d5b-41bc-9b49-56dbd6dbfd39/NK+SWIM+BOARDSHORT.png",
-      "price": "79000",
-      "currency": "KRW",
-      "available": null,
-      "url": "https://www.nike.com/kr/t/나이키-스윔-에포트리스-에센셜-여성-보드쇼츠-caSe9zmA/DM3745-010",
-      "createdAt": null,
-      "newUntil": null,
-      "source": "nike.com/kr (공식 사이트)",
-      "firstSeenAt": "2026-11-30T23:18:18.294Z",
-      "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
-    },
-    {
-      "id": "nike_DM3745-410",
-      "brand": "나이키",
-      "name": "나이키 스윔 에포트리스 에센셜 여성 보드쇼츠",
-      "image": "https://static.nike.com/a/images/t_default/845118be-9339-4689-a05d-511bf27feb9f/NK+SWIM+BOARDSHORT.png",
-      "price": "79000",
-      "currency": "KRW",
-      "available": null,
-      "url": "https://www.nike.com/kr/t/나이키-스윔-에포트리스-에센셜-여성-보드쇼츠-caSe9zmA/DM3745-410",
-      "createdAt": null,
-      "newUntil": null,
-      "source": "nike.com/kr (공식 사이트)",
-      "firstSeenAt": "2026-11-30T23:18:18.294Z",
-      "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
-    },
-    {
-      "id": "nike_HV7044-010",
-      "brand": "나이키",
-      "name": "나이키 스윔 브레이커 에센셜 남성 9인치 브리프 라인드 발리 쇼츠",
-      "image": "https://static.nike.com/a/images/t_default/54bf4bc6-81a1-445c-a38b-2954228e5cde/NK+ESSENT+9+VOLLEY+SHORT.png",
-      "price": "79000",
-      "currency": "KRW",
-      "available": null,
-      "url": "https://www.nike.com/kr/t/나이키-스윔-브레이커-에센셜-남성-9인치-브리프-라인드-발리-쇼츠-2uukTKii/HV7044-010",
-      "createdAt": null,
-      "newUntil": null,
-      "source": "nike.com/kr (공식 사이트)",
-      "firstSeenAt": "2026-11-30T23:18:18.294Z",
-      "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
-    },
-    {
-      "id": "nike_FZ6183-010",
-      "brand": "나이키",
-      "name": "나이키 스윔 리펠 백팩(35L)",
-      "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/44e29bb8-b1db-41d3-8fb4-c7fef1a18470/NIKE+35L+SWIM+BACKPACK+BAG.png",
-      "price": "129000",
-      "currency": "KRW",
-      "available": null,
-      "url": "https://www.nike.com/kr/t/나이키-스윔-리펠-백팩35l-eaa7bFTh/FZ6183-010",
-      "createdAt": null,
-      "newUntil": null,
-      "source": "nike.com/kr (공식 사이트)",
-      "firstSeenAt": "2026-12-04T04:47:25.203Z",
-      "isNew": true,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "nike_IQ7742-365",
@@ -2103,7 +1735,311 @@
       "source": "nike.com/kr (공식 사이트)",
       "firstSeenAt": "2026-11-30T23:18:18.294Z",
       "isNew": false,
-      "checkedAt": "2026-12-07T00:37:24.534Z"
+      "checkedAt": "2026-12-07T08:56:08.554Z"
+    },
+    {
+      "id": "nike_DV2704-010",
+      "brand": "나이키",
+      "name": "나이키 스윔 슬링 백(10L)",
+      "image": "https://static.nike.com/a/images/t_default/027a87e1-911f-4f70-8c78-23128005b586/NIKE+MESH+SLING+BAG+10L.png",
+      "price": "69000",
+      "currency": "KRW",
+      "available": null,
+      "url": "https://www.nike.com/kr/t/나이키-스윔-슬링-백10l-CZTnvUup/DV2704-010",
+      "createdAt": null,
+      "newUntil": null,
+      "source": "nike.com/kr (공식 사이트)",
+      "firstSeenAt": "2026-11-30T23:18:18.294Z",
+      "isNew": false,
+      "checkedAt": "2026-12-07T08:56:08.554Z"
+    },
+    {
+      "id": "nike_DV0136-539",
+      "brand": "나이키",
+      "name": "나이키 로커 이리데슨트 수영 백",
+      "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/d0d94602-2b65-4ccd-b3b4-85b6851001ab/NIKE+SOLID+IRDSCNT+LCKR+BAG+3L.png",
+      "price": "59000",
+      "currency": "KRW",
+      "available": null,
+      "url": "https://www.nike.com/kr/t/나이키-로커-이리데슨트-수영-백-wXabTzjB/DV0136-539",
+      "createdAt": null,
+      "newUntil": null,
+      "source": "nike.com/kr (공식 사이트)",
+      "firstSeenAt": "2026-11-30T23:18:18.294Z",
+      "isNew": false,
+      "checkedAt": "2026-12-07T08:56:08.554Z"
+    },
+    {
+      "id": "nike_DV0136-739",
+      "brand": "나이키",
+      "name": "나이키 로커 이리데슨트 수영 백",
+      "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/e14511e8-693f-41e3-b5dc-cc6622f7ce94/NIKE+SOLID+IRDSCNT+LCKR+BAG+3L.png",
+      "price": "59000",
+      "currency": "KRW",
+      "available": null,
+      "url": "https://www.nike.com/kr/t/나이키-로커-이리데슨트-수영-백-wXabTzjB/DV0136-739",
+      "createdAt": null,
+      "newUntil": null,
+      "source": "nike.com/kr (공식 사이트)",
+      "firstSeenAt": "2026-12-03T03:04:55.910Z",
+      "isNew": true,
+      "checkedAt": "2026-12-07T08:56:08.554Z"
+    },
+    {
+      "id": "nike_HV7048-410",
+      "brand": "나이키",
+      "name": "나이키 스윔 브레이커 에센셜 남성 5인치 브리프 라인드 발리 쇼츠",
+      "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/c4ff2ed6-2f55-4119-b876-6a8636705f8f/NK+ESSENT+5+VOLLEY+SHORT.png",
+      "price": "79000",
+      "currency": "KRW",
+      "available": null,
+      "url": "https://www.nike.com/kr/t/나이키-스윔-브레이커-에센셜-남성-5인치-브리프-라인드-발리-쇼츠-t18Gu60t/HV7048-410",
+      "createdAt": null,
+      "newUntil": null,
+      "source": "nike.com/kr (공식 사이트)",
+      "firstSeenAt": "2026-11-30T23:18:18.294Z",
+      "isNew": false,
+      "checkedAt": "2026-12-07T08:56:08.554Z"
+    },
+    {
+      "id": "nike_DX6115-410",
+      "brand": "나이키",
+      "name": "나이키 스윔 하이드로가드 에센셜 남성 드라이 핏 UV 긴팔 후드 탑",
+      "image": "https://static.nike.com/a/images/t_default/ed1a2a76-a477-42a6-b001-34ce287af472/NK+HEATHER+LNG+SLV+HOOD+HYDRO.png",
+      "price": "84100",
+      "currency": "KRW",
+      "available": null,
+      "url": "https://www.nike.com/kr/t/나이키-스윔-하이드로가드-에센셜-남성-드라이-핏-uv-긴팔-후드-탑-lQUNgsUg/DX6115-410",
+      "createdAt": null,
+      "newUntil": null,
+      "source": "nike.com/kr (공식 사이트)",
+      "firstSeenAt": "2026-11-30T23:18:18.294Z",
+      "isNew": false,
+      "checkedAt": "2026-12-07T08:56:08.554Z"
+    },
+    {
+      "id": "nike_DX6115-073",
+      "brand": "나이키",
+      "name": "나이키 스윔 하이드로가드 에센셜 남성 드라이 핏 UV 긴팔 후드 탑",
+      "image": "https://static.nike.com/a/images/t_default/e42bdf99-5d49-4d37-b352-7cf12718d2f7/NK+HEATHER+LNG+SLV+HOOD+HYDRO.png",
+      "price": "99000",
+      "currency": "KRW",
+      "available": null,
+      "url": "https://www.nike.com/kr/t/나이키-스윔-하이드로가드-에센셜-남성-드라이-핏-uv-긴팔-후드-탑-lQUNgsUg/DX6115-073",
+      "createdAt": null,
+      "newUntil": null,
+      "source": "nike.com/kr (공식 사이트)",
+      "firstSeenAt": "2026-11-30T23:18:18.294Z",
+      "isNew": false,
+      "checkedAt": "2026-12-07T08:56:08.554Z"
+    },
+    {
+      "id": "nike_DM3768-100",
+      "brand": "나이키",
+      "name": "나이키 스윔 하이드로가드 에센셜 남성 드라이 핏 UV 긴팔 탑",
+      "image": "https://static.nike.com/a/images/t_default/20663e57-48e3-4b3e-8d93-5f43a4059566/NK+ESSENTIAL+LONG+SLV+HYDRO.png",
+      "price": "75600",
+      "currency": "KRW",
+      "available": null,
+      "url": "https://www.nike.com/kr/t/나이키-스윔-하이드로가드-에센셜-남성-드라이-핏-uv-긴팔-탑-ewW4hn0J/DM3768-100",
+      "createdAt": null,
+      "newUntil": null,
+      "source": "nike.com/kr (공식 사이트)",
+      "firstSeenAt": "2026-11-30T23:18:18.294Z",
+      "isNew": false,
+      "checkedAt": "2026-12-07T08:56:08.554Z"
+    },
+    {
+      "id": "nike_DO8951-001",
+      "brand": "나이키",
+      "name": "ACG 에어 데슈츠+ 샌들",
+      "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/d7a785a1-713a-4d03-8532-a361c6572f59/ACG+AIR+DESCHUTZ%2B.png",
+      "price": "84100",
+      "currency": "KRW",
+      "available": null,
+      "url": "https://www.nike.com/kr/t/acg-에어-데슈츠-샌들-iQExmtCM/DO8951-001",
+      "createdAt": null,
+      "newUntil": null,
+      "source": "nike.com/kr (공식 사이트)",
+      "firstSeenAt": "2026-11-30T23:18:18.294Z",
+      "isNew": false,
+      "checkedAt": "2026-12-07T08:56:08.554Z"
+    },
+    {
+      "id": "nike_CZ2372-100",
+      "brand": "나이키",
+      "name": "나이키 스윔 하이드로가드 여성 드라이 핏 UV 긴팔 탑",
+      "image": "https://static.nike.com/a/images/t_default/c22b1974-b932-4c31-aa6c-407ca7d0ba41/NK+ESS+LS+HYDRO.png",
+      "price": "75600",
+      "currency": "KRW",
+      "available": null,
+      "url": "https://www.nike.com/kr/t/나이키-스윔-하이드로가드-여성-드라이-핏-uv-긴팔-탑-7PAy1Kg5/CZ2372-100",
+      "createdAt": null,
+      "newUntil": null,
+      "source": "nike.com/kr (공식 사이트)",
+      "firstSeenAt": "2026-11-30T23:18:18.294Z",
+      "isNew": false,
+      "checkedAt": "2026-12-07T08:56:08.554Z"
+    },
+    {
+      "id": "nike_DM3770-010",
+      "brand": "나이키",
+      "name": "나이키 스윔 하이드로가드 에센셜 남성 민소매 탑",
+      "image": "https://static.nike.com/a/images/t_default/95d7e89a-b1b9-4c5c-a57c-7252a0bee58d/NK+HEATER++SLVLESS+HYDRO.png",
+      "price": "50100",
+      "currency": "KRW",
+      "available": null,
+      "url": "https://www.nike.com/kr/t/나이키-스윔-하이드로가드-에센셜-남성-민소매-탑-d3ybclOU/DM3770-010",
+      "createdAt": null,
+      "newUntil": null,
+      "source": "nike.com/kr (공식 사이트)",
+      "firstSeenAt": "2026-11-30T23:18:18.294Z",
+      "isNew": false,
+      "checkedAt": "2026-12-07T08:56:08.554Z"
+    },
+    {
+      "id": "nike_DM3765-100",
+      "brand": "나이키",
+      "name": "나이키 스윔 하이드로가드 에센셜 남성 드라이 핏 UV 반팔 탑",
+      "image": "https://static.nike.com/a/images/t_default/05a8977b-8f7e-4292-bdf4-e5b62e3d4294/NK+ESSENTIAL+SHORT+SLV+HYDRO.png",
+      "price": "67100",
+      "currency": "KRW",
+      "available": null,
+      "url": "https://www.nike.com/kr/t/나이키-스윔-하이드로가드-에센셜-남성-드라이-핏-uv-반팔-탑-bCUiroFS/DM3765-100",
+      "createdAt": null,
+      "newUntil": null,
+      "source": "nike.com/kr (공식 사이트)",
+      "firstSeenAt": "2026-11-30T23:18:18.294Z",
+      "isNew": false,
+      "checkedAt": "2026-12-07T08:56:08.554Z"
+    },
+    {
+      "id": "nike_DM3765-410",
+      "brand": "나이키",
+      "name": "나이키 스윔 하이드로가드 에센셜 남성 드라이 핏 UV 반팔 탑",
+      "image": "https://static.nike.com/a/images/t_default/471929d1-aa2e-4ba5-b888-ddf282798899/NK+ESSENTIAL+SHORT+SLV+HYDRO.png",
+      "price": "79000",
+      "currency": "KRW",
+      "available": null,
+      "url": "https://www.nike.com/kr/t/나이키-스윔-하이드로가드-에센셜-남성-드라이-핏-uv-반팔-탑-bCUiroFS/DM3765-410",
+      "createdAt": null,
+      "newUntil": null,
+      "source": "nike.com/kr (공식 사이트)",
+      "firstSeenAt": "2026-11-30T23:18:18.294Z",
+      "isNew": false,
+      "checkedAt": "2026-12-07T08:56:08.554Z"
+    },
+    {
+      "id": "nike_HV8593-012",
+      "brand": "나이키",
+      "name": "나이키 스윔 스윔 타월",
+      "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/69ff36f8-a136-4e51-946d-daa141701e64/NIKE+SWIM+TOWEL.png",
+      "price": "39000",
+      "currency": "KRW",
+      "available": null,
+      "url": "https://www.nike.com/kr/t/나이키-스윔-스윔-타월-kkFlVfk4/HV8593-012",
+      "createdAt": null,
+      "newUntil": null,
+      "source": "nike.com/kr (공식 사이트)",
+      "firstSeenAt": "2026-11-30T23:18:18.294Z",
+      "isNew": false,
+      "checkedAt": "2026-12-07T08:56:08.554Z"
+    },
+    {
+      "id": "nike_HV8593-406",
+      "brand": "나이키",
+      "name": "나이키 스윔 스윔 타월",
+      "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/515b7655-9ff3-4ee5-a5b1-a99475f6b48d/NIKE+SWIM+TOWEL.png",
+      "price": "39000",
+      "currency": "KRW",
+      "available": null,
+      "url": "https://www.nike.com/kr/t/나이키-스윔-스윔-타월-kkFlVfk4/HV8593-406",
+      "createdAt": null,
+      "newUntil": null,
+      "source": "nike.com/kr (공식 사이트)",
+      "firstSeenAt": "2026-11-30T23:18:18.294Z",
+      "isNew": false,
+      "checkedAt": "2026-12-07T08:56:08.554Z"
+    },
+    {
+      "id": "nike_HV8593-645",
+      "brand": "나이키",
+      "name": "나이키 스윔 스윔 타월",
+      "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/c57b4d65-8bbb-429e-80c8-b5df8a84700d/NIKE+SWIM+TOWEL.png",
+      "price": "39000",
+      "currency": "KRW",
+      "available": null,
+      "url": "https://www.nike.com/kr/t/나이키-스윔-스윔-타월-kkFlVfk4/HV8593-645",
+      "createdAt": null,
+      "newUntil": null,
+      "source": "nike.com/kr (공식 사이트)",
+      "firstSeenAt": "2026-12-03T03:04:55.910Z",
+      "isNew": true,
+      "checkedAt": "2026-12-07T08:56:08.554Z"
+    },
+    {
+      "id": "nike_DM3745-010",
+      "brand": "나이키",
+      "name": "나이키 스윔 에포트리스 에센셜 여성 보드쇼츠",
+      "image": "https://static.nike.com/a/images/t_default/396e0ffc-6d5b-41bc-9b49-56dbd6dbfd39/NK+SWIM+BOARDSHORT.png",
+      "price": "79000",
+      "currency": "KRW",
+      "available": null,
+      "url": "https://www.nike.com/kr/t/나이키-스윔-에포트리스-에센셜-여성-보드쇼츠-caSe9zmA/DM3745-010",
+      "createdAt": null,
+      "newUntil": null,
+      "source": "nike.com/kr (공식 사이트)",
+      "firstSeenAt": "2026-11-30T23:18:18.294Z",
+      "isNew": false,
+      "checkedAt": "2026-12-07T08:56:08.554Z"
+    },
+    {
+      "id": "nike_DM3745-410",
+      "brand": "나이키",
+      "name": "나이키 스윔 에포트리스 에센셜 여성 보드쇼츠",
+      "image": "https://static.nike.com/a/images/t_default/845118be-9339-4689-a05d-511bf27feb9f/NK+SWIM+BOARDSHORT.png",
+      "price": "79000",
+      "currency": "KRW",
+      "available": null,
+      "url": "https://www.nike.com/kr/t/나이키-스윔-에포트리스-에센셜-여성-보드쇼츠-caSe9zmA/DM3745-410",
+      "createdAt": null,
+      "newUntil": null,
+      "source": "nike.com/kr (공식 사이트)",
+      "firstSeenAt": "2026-11-30T23:18:18.294Z",
+      "isNew": false,
+      "checkedAt": "2026-12-07T08:56:08.554Z"
+    },
+    {
+      "id": "nike_HV7044-010",
+      "brand": "나이키",
+      "name": "나이키 스윔 브레이커 에센셜 남성 9인치 브리프 라인드 발리 쇼츠",
+      "image": "https://static.nike.com/a/images/t_default/54bf4bc6-81a1-445c-a38b-2954228e5cde/NK+ESSENT+9+VOLLEY+SHORT.png",
+      "price": "79000",
+      "currency": "KRW",
+      "available": null,
+      "url": "https://www.nike.com/kr/t/나이키-스윔-브레이커-에센셜-남성-9인치-브리프-라인드-발리-쇼츠-2uukTKii/HV7044-010",
+      "createdAt": null,
+      "newUntil": null,
+      "source": "nike.com/kr (공식 사이트)",
+      "firstSeenAt": "2026-11-30T23:18:18.294Z",
+      "isNew": false,
+      "checkedAt": "2026-12-07T08:56:08.554Z"
+    },
+    {
+      "id": "nike_FZ6183-010",
+      "brand": "나이키",
+      "name": "나이키 스윔 리펠 백팩(35L)",
+      "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/44e29bb8-b1db-41d3-8fb4-c7fef1a18470/NIKE+35L+SWIM+BACKPACK+BAG.png",
+      "price": "129000",
+      "currency": "KRW",
+      "available": null,
+      "url": "https://www.nike.com/kr/t/나이키-스윔-리펠-백팩35l-eaa7bFTh/FZ6183-010",
+      "createdAt": null,
+      "newUntil": null,
+      "source": "nike.com/kr (공식 사이트)",
+      "firstSeenAt": "2026-12-04T04:47:25.203Z",
+      "isNew": true,
+      "checkedAt": "2026-12-07T08:56:08.554Z"
     },
     {
       "id": "keelow_207",
