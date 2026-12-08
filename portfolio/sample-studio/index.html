@@ -50,10 +50,11 @@
     border-bottom:1px solid rgba(220,236,235,.9);
   }
   .nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:24px}
-  .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.02em;font-size:18px;color:var(--navy)}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.02em;font-size:18px;color:var(--navy);white-space:nowrap}
   .brand .mark{width:34px;height:34px;border-radius:12px;background:linear-gradient(150deg,var(--mint),var(--mint-deep));display:grid;place-items:center;box-shadow:0 10px 18px -10px rgba(17,181,166,.9)}
   .brand small{display:block;font-size:10px;letter-spacing:.22em;color:var(--gray);font-weight:700;margin-top:-4px}
-  .nav nav{display:flex;align-items:center;gap:30px;font-size:15px;font-weight:600;color:#33525f}
+  .nav nav{display:flex;align-items:center;gap:30px;font-size:15px;font-weight:600;color:#33525f;white-space:nowrap}
+  .nav > .btn{white-space:nowrap;flex:none}
   .nav nav a{position:relative;padding:6px 0}
   .nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--mint-deep);transform:scaleX(0);transform-origin:left;transition:transform .25s}
   .nav nav a:hover::after{transform:scaleX(1)}
@@ -71,10 +72,15 @@
   .btn-ghost{background:rgba(255,255,255,.7);border-color:var(--line);color:var(--navy)}
   .btn-ghost:hover{background:#fff;border-color:#b9dedb}
   .btn-sm{padding:10px 18px;font-size:14px}
-  @media (max-width:960px){
+  @media (max-width:1080px){
     .nav nav{display:none}
     .nav{height:64px}
     .nav .btn{padding:10px 16px;font-size:14px}
+  }
+  @media (max-width:720px){
+    .nav > .btn{display:none}
+    .brand{font-size:16px}
+    .brand small{font-size:8.5px;letter-spacing:.16em}
   }
 
   /* ---------- hero ---------- */
@@ -138,6 +144,11 @@
     .hero-meta{gap:20px}
     .chip.c1{left:2px}
     .chip.c2{right:2px}
+  }
+  @media (max-width:520px){
+    .hero h1{font-size:29px}
+    .hero p.lead{font-size:15px}
+    .hero-meta div strong{font-size:21px}
   }
 
   /* ---------- trust strip ---------- */
@@ -217,7 +228,7 @@
   .stars{display:flex;gap:3px;color:#f5a623}
   .rev p{margin:0;font-size:14.6px;color:#2f4d5a;line-height:1.75}
   .rev .who{display:flex;align-items:center;gap:10px;margin-top:auto;padding-top:14px;border-top:1px solid #eef5f4}
-  .rev .who i{width:32px;height:32px;border-radius:50%;background:var(--mint-soft);color:#0a8578;font-style:normal;font-weight:800;font-size:13px;display:grid;place-items:center}
+  .rev .who i{flex:0 0 32px;width:32px;height:32px;border-radius:50%;background:var(--mint-soft);color:#0a8578;font-style:normal;font-weight:800;font-size:13px;display:grid;place-items:center}
   .rev .who b{font-size:13.5px;color:var(--navy)}
   .rev .who span{font-size:12px;color:var(--gray)}
   @media (max-width:960px){.rev-grid{grid-template-columns:1fr;margin-top:28px}}
@@ -293,8 +304,8 @@
   /* footer */
   footer{background:var(--navy);color:#9fc4c2;padding:44px 0 36px;font-size:13.5px}
   footer .wrap{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:flex-start}
-  footer .brand{color:#fff}
-  footer .brand small{color:#7fb3b0}
+  footer .fbrand{color:#fff;font-weight:800;font-size:16px;letter-spacing:-.02em;white-space:nowrap}
+  footer .fbrand small{display:block;font-size:9.5px;letter-spacing:.2em;color:#7fb3b0;font-weight:700;margin-top:3px}
   footer a:hover{color:#fff}
   .demo-note{margin-top:20px;padding-top:18px;border-top:1px solid rgba(255,255,255,.1);color:#6f9c99;font-size:12px;width:100%}
 
@@ -365,7 +376,7 @@
     <div class="wrap hero-grid">
       <div>
         <span class="eyebrow"><span class="dot" aria-hidden="true"></span>구미 유일 4레인 전용 수영장 · 리포머 스튜디오</span>
-        <h1>물결처럼, 가볍게.<br><em>몸이 기억하는</em> 가장 편안한 운동.</h1>
+        <h1>물결처럼, 가볍게.<br><em>몸이 기억하는</em> 편안함.</h1>
         <p class="lead">수영 교정과 리포머 필라테스를 한 공간에서. 소수 정예 4인 수업으로 물에 대한 두려움부터 자세 교정까지, 내 몸의 속도에 맞춰 시작합니다.</p>
         <div class="hero-cta">
           <button class="btn btn-primary" data-open-modal>무료 체험 수업 신청 <span aria-hidden="true">→</span></button>
@@ -413,21 +424,21 @@
               </g>
               <rect x="14" y="14" width="26" height="278" rx="10" fill="#ffffff" opacity=".6"/>
             </g>
-            <!-- swimmer -->
-            <g transform="translate(150 250)">
-              <circle cx="112" cy="-52" r="17" fill="#0b2a3b"/>
-              <path d="M40 6c22-24 60-30 96-14 12 5 18 4 26-4" stroke="#0b2a3b" stroke-width="12" stroke-linecap="round" fill="none"/>
-              <path d="M52 20c30-8 74-4 108 16" stroke="#06303a" stroke-width="7" stroke-linecap="round" fill="none" opacity=".35"/>
-              <path d="M6 46c18-12 34 12 52 0s34 12 52 0 34 12 52 0" stroke="#ffffff" stroke-width="6" stroke-linecap="round" fill="none"/>
+            <!-- ripples & bubbles -->
+            <g transform="translate(150 250)" opacity=".95">
+              <ellipse cx="120" cy="34" rx="96" ry="17" fill="#ffffff" opacity=".38"/>
+              <ellipse cx="120" cy="34" rx="62" ry="10" fill="#ffffff" opacity=".5"/>
+              <path d="M24 34c18-10 34 10 52 0s34 10 52 0 34 10 52 0 34 10 52 0" stroke="#ffffff" stroke-width="5" stroke-linecap="round" fill="none" opacity=".85"/>
+            </g>
+            <g fill="#ffffff">
+              <circle cx="186" cy="186" r="9" opacity=".8"/>
+              <circle cx="208" cy="158" r="5" opacity=".6"/>
+              <circle cx="164" cy="152" r="4" opacity=".5"/>
+              <circle cx="232" cy="196" r="3.4" opacity=".45"/>
             </g>
             <!-- ladder -->
             <g stroke="#0b2a3b" stroke-width="4" fill="none" opacity=".5">
               <path d="M452 402v-40M470 402v-40M452 372h18M452 386h18"/>
-            </g>
-            <g transform="translate(38 60)" opacity=".9">
-              <rect width="150" height="58" rx="14" fill="#ffffff"/>
-              <text x="16" y="24" font-family="Pretendard,sans-serif" font-size="11" font-weight="700" fill="#5d7886">TODAY WATER</text>
-              <text x="16" y="45" font-family="Pretendard,sans-serif" font-size="17" font-weight="800" fill="#0b2a3b">31.2℃</text>
             </g>
           </svg>
         </div>
@@ -743,8 +754,8 @@
 <footer>
   <div class="wrap">
     <div>
-      <div class="brand" style="font-size:16px">아쿠아플로우 스튜디오
-        <small style="display:block;font-size:10px;letter-spacing:.2em;margin-top:2px">AQUAFLOW STUDIO</small>
+      <div class="fbrand">아쿠아플로우 스튜디오
+        <small>AQUAFLOW STUDIO</small>
       </div>
       <p style="margin:12px 0 0;font-size:12.5px;line-height:1.8">경북 구미시 인동중앙로 12, 3층 · 054-000-0000<br>평일 06:00–22:00 · 토 09:00–18:00 · 일 휴무</p>
     </div>
