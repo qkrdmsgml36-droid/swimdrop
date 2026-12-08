@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>shot harness</title>
+<style>
+  html,body{margin:0;background:#e9e9e9}
+  .frame{position:absolute;top:0;background:#fff;overflow:hidden;border:0}
+  #d{left:0;width:1280px;height:920px}
+  #m{left:1300px;width:390px;height:844px}
+  iframe{display:block;border:0;background:#fff}
+</style></head>
+<body>
+<div id="d" class="frame"><iframe id="df" width="1280" height="920"></iframe></div>
+<div id="m" class="frame"><iframe id="mf" width="390" height="844"></iframe></div>
+<script>
+const p = new URLSearchParams(location.search);
+const src = p.get('src') || '../sample-studio/index.html';
+const df = document.getElementById('df'), mf = document.getElementById('mf');
+df.src = src; mf.src = src;
+function wait(ms){ return new Promise(r=>setTimeout(r,ms)); }
+function hook(f){
+  if (p.get('nosticky')) {
+    try { const st=f.contentDocument.createElement('style');
+      st.textContent='header.site{position:absolute !important}';
+      f.contentDocument.head.appendChild(st); } catch(e){}
+  }
+}
+df.addEventListener('load', ()=>hook(df));
+mf.addEventListener('load', ()=>hook(mf));
+window.dScroll = (y,ms) => { const w=df.contentWindow; const max=df.contentDocument.documentElement.scrollHeight-920;
+  w.scrollTo(0, Math.max(0,Math.min(y,max))); return wait(ms||900).then(()=>({y:w.scrollY, doc:df.contentDocument.documentElement.scrollHeight})); };
+window.mScroll = (y,ms) => { const w=mf.contentWindow; const max=mf.contentDocument.documentElement.scrollHeight-844;
+  w.scrollTo(0, Math.max(0,Math.min(y,max))); return wait(ms||900).then(()=>({y:w.scrollY, doc:mf.contentDocument.documentElement.scrollHeight})); };
+window.dDoc = () => df.contentDocument.documentElement.scrollHeight;
+window.mDoc = () => mf.contentDocument.documentElement.scrollHeight;
+</script>
+</body></html>
