@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>frame harness</title>
+<style>
+  html,body{margin:0;background:#f4f4f4}
+  #box{position:absolute;left:0;top:0;background:#fff;overflow:hidden}
+  iframe{width:100%;height:100%;border:0;display:block;background:#fff}
+</style></head>
+<body>
+<div id="box"><iframe id="f"></iframe></div>
+<script>
+const p = new URLSearchParams(location.search);
+const src = p.get('src') || '../sample-studio/index.html';
+const w = parseInt(p.get('w')||'1280',10), h = parseInt(p.get('h')||'900',10);
+document.getElementById('box').style.width = w+'px';
+document.getElementById('box').style.height = h+'px';
+const f = document.getElementById('f');
+f.style.width = w+'px'; f.style.height = h+'px';
+f.src = src;
+window.scrollFrame = (y) => { f.contentWindow.scrollTo(0,y); return f.contentWindow.scrollY; };
+window.docHeight = () => f.contentDocument.documentElement.scrollHeight;
+window.snap = () => ({w, h, doc: window.docHeight(), y: f.contentWindow.scrollY});
+window.ready = true;
+</script>
+</body></html>
