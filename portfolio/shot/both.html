@@ -19,7 +19,7 @@ function wait(ms){ return new Promise(r=>setTimeout(r,ms)); }
 function hook(f){
   if (p.get('nosticky')) {
     try { const st=f.contentDocument.createElement('style');
-      st.textContent='header.site{position:absolute !important}';
+      st.textContent='header.site{position:absolute !important}html{scrollbar-width:none}html::-webkit-scrollbar{width:0;height:0}';
       f.contentDocument.head.appendChild(st); } catch(e){}
   }
 }
