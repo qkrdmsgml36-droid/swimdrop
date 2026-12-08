@@ -1,0 +1,702 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>온기 로스터리 | 직접 볶는 동네 카페 & 베이커리</title>
+<meta name="description" content="매주 화요일, 직접 볶은 원두. 갓 구운 사워도우와 계절 과일 디저트가 있는 구미 온기 로스터리.">
+<meta name="theme-color" content="#3b2418">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root{
+    --cream:#fbf5ea;
+    --cream-2:#f6ebd9;
+    --terra:#c4663f;
+    --terra-soft:#f0d3c2;
+    --espresso:#38221a;
+    --espresso-2:#4d3225;
+    --ink:#3f2a20;
+    --muted:#8a6d5b;
+    --line:#e7d7c2;
+    --gold:#c99a53;
+    --maxw:1160px;
+    --radius:20px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--cream);color:var(--ink);
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+    line-height:1.72;-webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none}
+  img,svg{display:block;max-width:100%}
+  .wrap{width:min(100% - 44px,var(--maxw));margin-inline:auto}
+  @media (max-width:720px){.wrap{width:min(100% - 32px,var(--maxw))}}
+  .serif{font-family:"Noto Serif KR","Nanum Myeongjo",serif}
+  .skip{position:absolute;left:-9999px;background:var(--espresso);color:#fff;padding:12px 18px;z-index:300}
+  .skip:focus{left:0}
+
+  /* header */
+  header.site{position:sticky;top:0;z-index:60;background:rgba(251,245,234,.88);backdrop-filter:blur(12px);border-bottom:1px solid rgba(231,215,194,.9)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:78px;gap:22px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .brand .bean{width:38px;height:38px;border-radius:50%;background:radial-gradient(circle at 32% 28%,#6b4230,#2f1a12);display:grid;place-items:center;box-shadow:inset 0 0 0 1px rgba(255,255,255,.14)}
+  .brand .nm{font-family:"Noto Serif KR",serif;font-weight:700;font-size:20px;letter-spacing:-.02em;color:var(--espresso);line-height:1.15}
+  .brand .nm small{display:block;font-family:"Pretendard Variable",sans-serif;font-size:9.5px;letter-spacing:.28em;color:var(--muted);font-weight:600;margin-top:3px}
+  .nav nav{display:flex;gap:30px;font-size:14.5px;font-weight:600;color:#6c4f3e}
+  .nav nav a{padding:6px 0;border-bottom:1px solid transparent;transition:border-color .2s,color .2s}
+  .nav nav a:hover{color:var(--terra);border-color:var(--terra)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-family:inherit;font-weight:700;font-size:14.5px;
+    border-radius:999px;padding:13px 24px;border:1px solid transparent;cursor:pointer;transition:.24s}
+  .btn-primary{background:var(--espresso);color:#f8ead7}
+  .btn-primary:hover{background:#24140e;transform:translateY(-1px)}
+  .btn-terra{background:var(--terra);color:#fff;box-shadow:0 14px 28px -18px rgba(196,102,63,.95)}
+  .btn-terra:hover{background:#ad5634;transform:translateY(-2px)}
+  .btn-line{border-color:var(--line);background:rgba(255,255,255,.5);color:var(--espresso)}
+  .btn-line:hover{background:#fff;border-color:#d8c1a7}
+  .btn-sm{padding:10px 18px;font-size:13.5px}
+  @media (max-width:940px){.nav nav{display:none}.nav{height:68px}}
+
+  /* hero */
+  .hero{position:relative;overflow:hidden;padding:64px 0 70px;
+    background:
+      radial-gradient(760px 460px at 82% 4%,#fbe6cf 0%,rgba(251,230,207,0) 62%),
+      radial-gradient(620px 380px at 0% 92%,#f6ead6 0%,rgba(246,234,214,0) 60%);
+  }
+  .hero::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+    background-image:radial-gradient(rgba(180,150,120,.22) 1px,transparent 1px);background-size:18px 18px;}
+  .hero-grid{position:relative;display:grid;grid-template-columns:1.04fr .96fr;gap:52px;align-items:center}
+  .hero .badge{display:inline-flex;align-items:center;gap:9px;font-size:12.5px;font-weight:700;letter-spacing:.04em;
+    color:#8a4a2c;background:#fbe7d6;border:1px solid #f0cdb4;border-radius:999px;padding:8px 15px}
+  .hero h1{font-family:"Noto Serif KR",serif;font-weight:700;font-size:clamp(34px,4.3vw,56px);line-height:1.28;letter-spacing:-.045em;color:var(--espresso);margin:22px 0 0}
+  .hero h1 span{color:var(--terra);position:relative}
+  .hero h1 span::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:9px;background:rgba(201,154,83,.28);border-radius:4px;z-index:-1}
+  .hero p{margin:22px 0 0;font-size:16.5px;color:#7b6152;max-width:30em}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+  .signature-row{display:flex;gap:26px;margin-top:34px;flex-wrap:wrap;font-size:13px;color:#8a6d5b}
+  .signature-row div{display:flex;flex-direction:column}
+  .signature-row b{font-family:"Noto Serif KR",serif;font-size:21px;color:var(--espresso);letter-spacing:-.02em}
+  .hero-visual{position:relative;display:grid;place-items:center}
+  .photo-card{
+    width:100%;border-radius:180px 180px 26px 26px;overflow:hidden;
+    background:linear-gradient(170deg,#f7e3cc,#eccfae 60%,#e0bb95);
+    border:1px solid #e6cdb0;box-shadow:0 44px 70px -52px rgba(59,36,24,.85);
+    position:relative;
+  }
+  .photo-card svg{width:100%;height:auto}
+  .stamp{
+    position:absolute;right:-6px;top:16px;width:96px;height:96px;border-radius:50%;
+    background:var(--terra);color:#fff7ee;display:grid;place-items:center;text-align:center;
+    font-size:10.5px;font-weight:700;letter-spacing:.08em;line-height:1.4;
+    transform:rotate(9deg);box-shadow:0 16px 30px -18px rgba(196,102,63,.9)
+  }
+  .note{
+    position:absolute;left:-16px;bottom:26px;background:#fffdf8;border:1px solid var(--line);border-radius:16px;
+    padding:14px 18px;box-shadow:0 22px 36px -30px rgba(59,36,24,.7);
+  }
+  .note b{display:block;font-family:"Noto Serif KR",serif;font-size:16px;color:var(--espresso)}
+  .note span{font-size:12px;color:var(--muted)}
+  @media (max-width:940px){
+    .hero{padding:38px 0 46px}
+    .hero-grid{grid-template-columns:1fr;gap:32px}
+    .hero-visual{order:-1;max-width:400px;margin-inline:auto;width:100%}
+    .photo-card{border-radius:130px 130px 22px 22px}
+    .stamp{width:78px;height:78px;font-size:9px;right:0}
+    .note{left:0;bottom:10px;padding:11px 14px}
+  }
+
+  /* marquee */
+  .marquee{background:var(--espresso);color:#e8d3b8;overflow:hidden;border-top:1px solid #24140e;border-bottom:1px solid #24140e}
+  .marquee .track{display:flex;gap:38px;padding:14px 0;white-space:nowrap;font-size:13px;letter-spacing:.1em;font-weight:600;animation:slide 32s linear infinite}
+  .marquee span{display:inline-flex;align-items:center;gap:38px}
+  .marquee span::after{content:"✳";color:var(--gold);font-size:12px}
+  @keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  @media (prefers-reduced-motion:reduce){.marquee .track{animation:none}}
+
+  section{padding:92px 0}
+  .kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:800;letter-spacing:.22em;color:var(--terra);text-transform:uppercase}
+  .kicker::before{content:"";width:26px;height:1px;background:var(--terra)}
+  h2{font-family:"Noto Serif KR",serif;font-weight:700;font-size:clamp(27px,3.2vw,40px);line-height:1.32;letter-spacing:-.04em;color:var(--espresso);margin:16px 0 0}
+  .sec-head{max-width:620px}
+  .sec-head p{margin:16px 0 0;color:#7b6152;font-size:15.5px}
+  @media (max-width:720px){section{padding:60px 0}h2{font-size:27px}}
+
+  /* menu */
+  .menu-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px}
+  .m-card{background:#fffdf8;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
+  .m-card:hover{transform:translateY(-5px);box-shadow:0 30px 50px -40px rgba(59,36,24,.6)}
+  .m-art{aspect-ratio:4/3;position:relative;display:grid;place-items:center;background:linear-gradient(160deg,#f9eddd,#f2dcc4)}
+  .m-art svg{width:100%;height:100%}
+  .m-body{padding:18px 18px 20px;display:flex;flex-direction:column;gap:7px;flex:1}
+  .m-body .top{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+  .m-body h3{margin:0;font-family:"Noto Serif KR",serif;font-size:17px;color:var(--espresso);letter-spacing:-.02em}
+  .m-body .won{font-weight:800;font-size:15px;color:var(--terra);white-space:nowrap}
+  .m-body p{margin:0;font-size:13px;color:#8a6d5b;line-height:1.66;flex:1}
+  .m-body .tag{font-size:11px;font-weight:700;color:#8a4a2c;background:#fbe7d6;border-radius:6px;padding:3px 8px;align-self:flex-start;margin-top:4px}
+  @media (max-width:1000px){.menu-grid{grid-template-columns:repeat(2,1fr);margin-top:30px}}
+  @media (max-width:520px){.menu-grid{grid-template-columns:1fr;gap:14px}}
+
+  /* story */
+  .story{background:var(--espresso);color:#f0dcc2;position:relative;overflow:hidden}
+  .story::before{content:"";position:absolute;right:-140px;top:-140px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(201,154,83,.22),transparent 65%)}
+  .story .kicker{color:var(--gold)}
+  .story .kicker::before{background:var(--gold)}
+  .story h2{color:#fbf1e2}
+  .story .sec-head p{color:#bda58f}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:48px;position:relative}
+  .step{padding-top:24px;border-top:1px solid rgba(232,211,184,.24)}
+  .step .no{font-family:"Noto Serif KR",serif;font-size:13px;color:var(--gold);letter-spacing:.16em}
+  .step h4{margin:10px 0 8px;font-family:"Noto Serif KR",serif;font-size:19px;color:#fdf5e9;letter-spacing:-.02em}
+  .step p{margin:0;font-size:14px;color:#bda58f;line-height:1.75}
+  .story-foot{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;margin-top:58px;align-items:center}
+  .story-quote{font-family:"Noto Serif KR",serif;font-size:clamp(19px,2.2vw,26px);line-height:1.6;color:#fbf1e2;letter-spacing:-.03em;margin:0}
+  .story-quote span{color:var(--gold)}
+  .bag-card{background:rgba(255,255,255,.05);border:1px solid rgba(232,211,184,.2);border-radius:18px;padding:24px}
+  .bag-card h5{margin:0 0 6px;font-size:13px;letter-spacing:.14em;color:var(--gold);font-weight:700}
+  .bag-card ul{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:12px}
+  .bag-card li{display:flex;justify-content:space-between;gap:12px;font-size:14px;border-bottom:1px dashed rgba(232,211,184,.18);padding-bottom:11px}
+  .bag-card li:last-child{border:none;padding-bottom:0}
+  .bag-card li b{color:#fdf5e9;font-weight:700}
+  .bag-card li span{color:#bda58f;font-size:13px}
+  @media (max-width:940px){.steps{grid-template-columns:1fr;gap:18px;margin-top:30px}.story-foot{grid-template-columns:1fr;gap:26px;margin-top:36px}}
+
+  /* space */
+  .space-grid{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center}
+  .mosaic{display:grid;grid-template-columns:1.2fr .8fr;grid-template-rows:auto auto;gap:14px}
+  .tile{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#f4e3ce}
+  .tile svg{width:100%;height:100%;display:block}
+  .tile.tall{grid-row:span 2}
+  .feat-list{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:16px}
+  .feat-list li{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start;font-size:14.5px;color:#6c4f3e}
+  .feat-list .ic{width:34px;height:34px;border-radius:11px;background:#f7e5d2;display:grid;place-items:center;flex:none}
+  .feat-list b{display:block;color:var(--espresso);font-size:15px;margin-bottom:2px}
+  @media (max-width:940px){.space-grid{grid-template-columns:1fr;gap:28px}}
+
+  /* reviews */
+  .quotes{background:var(--cream-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .q-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+  .q{background:#fffdf8;border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:14px}
+  .q .mark{font-family:"Noto Serif KR",serif;font-size:34px;line-height:.6;color:var(--terra-soft)}
+  .q p{margin:0;font-size:14.4px;color:#5c4133;line-height:1.8;flex:1}
+  .q .who{font-size:12.5px;color:var(--muted);font-weight:600;padding-top:12px;border-top:1px solid #f0e2d2}
+  @media (max-width:940px){.q-grid{grid-template-columns:1fr;margin-top:26px}}
+
+  /* visit */
+  .visit-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:24px;margin-top:44px;align-items:start}
+  .card{background:#fffdf8;border:1px solid var(--line);border-radius:22px;padding:28px}
+  .card h3{margin:0 0 4px;font-family:"Noto Serif KR",serif;font-size:20px;color:var(--espresso);letter-spacing:-.02em}
+  .card .sub{margin:0 0 20px;font-size:13px;color:var(--muted)}
+  .hours{list-style:none;margin:0;padding:0}
+  .hours li{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px dashed #eddfcd;font-size:14px}
+  .hours li:last-child{border:none}
+  .hours li span{color:var(--muted)}
+  .hours li b{color:var(--espresso)}
+  .hours li b.now{color:var(--terra)}
+  .info-lines{margin:20px 0 0;padding:0;list-style:none;display:grid;gap:12px;font-size:13.5px;color:#6c4f3e}
+  .info-lines li{display:grid;grid-template-columns:auto 1fr;gap:10px}
+  .info-lines b{font-size:11px;letter-spacing:.14em;color:var(--terra);font-weight:800;padding-top:3px}
+  .map{margin-top:18px;height:190px;border-radius:16px;border:1px solid var(--line);overflow:hidden;position:relative;background:#efe3d0}
+  .map svg{position:absolute;inset:0;width:100%;height:100%}
+  .map .pin{position:absolute;left:46%;top:52%;transform:translate(-50%,-100%);text-align:center}
+  .map .pin span{background:var(--terra);color:#fff;font-size:11px;font-weight:700;padding:5px 10px;border-radius:999px;white-space:nowrap;box-shadow:0 8px 16px -10px rgba(0,0,0,.5)}
+  @media (max-width:940px){.visit-grid{grid-template-columns:1fr;margin-top:28px}}
+
+  /* catering form */
+  .catering{background:linear-gradient(160deg,#fbeada,#f5dfc8);border-top:1px solid var(--line)}
+  .cat-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:start}
+  .cat-grid h2{font-size:clamp(26px,2.9vw,36px)}
+  .cat-points{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:14px;font-size:14px;color:#6c4f3e}
+  .cat-points li{display:flex;gap:11px;align-items:flex-start}
+  .cat-points li::before{content:"✓";font-weight:800;color:var(--terra);flex:none;width:20px;height:20px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:11px;margin-top:3px}
+  .form-card{background:#fffdf8;border:1px solid #e9d6bd;border-radius:24px;padding:30px;box-shadow:0 34px 60px -46px rgba(59,36,24,.8)}
+  .field{margin-bottom:15px}
+  .field label{display:block;font-size:12.5px;font-weight:700;color:#6c4f3e;margin-bottom:6px}
+  .field label .req{color:var(--terra)}
+  .field input,.field select,.field textarea{width:100%;font-family:inherit;font-size:14.5px;color:var(--ink);background:#fdf9f2;
+    border:1px solid #e5d3bb;border-radius:11px;padding:12px 14px;transition:.2s;appearance:none}
+  .field select{background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238a6d5b' stroke-width='2.2' stroke-linecap='round'><path d='M6 9l6 6 6-6'/></svg>");background-repeat:no-repeat;background-position:right 13px center;background-size:15px;padding-right:36px}
+  .field textarea{min-height:92px;resize:vertical}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--terra);box-shadow:0 0 0 4px rgba(196,102,63,.12);background:#fff}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+  @media (max-width:560px){.row2{grid-template-columns:1fr}}
+  .checks{display:flex;gap:9px;align-items:flex-start;font-size:12.4px;color:var(--muted);line-height:1.6;margin:4px 0 16px}
+  .checks input{width:16px;height:16px;margin-top:2px;accent-color:var(--terra);flex:none}
+  .note-line{font-size:11.5px;color:#a68b77;text-align:center;margin:12px 0 0}
+  .success{display:none;text-align:center;padding:20px 6px 8px}
+  .success.show{display:block}
+  .success .cup{margin:0 auto 16px;width:64px;height:64px;border-radius:50%;background:#fbeada;display:grid;place-items:center}
+  .success h4{margin:0 0 8px;font-family:"Noto Serif KR",serif;font-size:20px;color:var(--espresso)}
+  .success p{margin:0 0 20px;color:var(--muted);font-size:13.5px}
+  @media (max-width:940px){.cat-grid{grid-template-columns:1fr;gap:26px}.form-card{padding:22px}}
+
+  /* footer */
+  footer{background:var(--espresso);color:#bda58f;padding:50px 0 38px;font-size:13px}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between}
+  footer .nm{font-family:"Noto Serif KR",serif;color:#fbf1e2;font-size:18px}
+  footer .nm small{display:block;font-family:"Pretendard Variable",sans-serif;font-size:9.5px;letter-spacing:.26em;color:#8f7663;margin-top:4px}
+  footer nav{display:grid;gap:9px}
+  footer nav a:hover{color:#fbf1e2}
+  footer .demo{width:100%;border-top:1px solid rgba(232,211,184,.16);margin-top:10px;padding-top:18px;font-size:11.5px;color:#8f7663}
+  .mobile-cta{display:none}
+  @media (max-width:720px){
+    .mobile-cta{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:70;padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+      background:rgba(251,245,234,.96);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+    .mobile-cta .btn{flex:1;padding:14px 10px;font-size:14px}
+    body{padding-bottom:76px}
+  }
+  .reveal{opacity:0;transform:translateY(16px);transition:opacity .8s ease,transform .8s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로가기</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="온기 로스터리 홈">
+      <span class="bean" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><ellipse cx="12" cy="12" rx="6.4" ry="8.6" transform="rotate(28 12 12)" stroke="#d9b98f" stroke-width="1.6"/><path d="M8.2 17.4c3.6-2.2 4-6.8 7.6-10.2" stroke="#d9b98f" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </span>
+      <span class="nm">온기 로스터리<small>ONGI ROASTERY</small></span>
+    </a>
+    <nav aria-label="주요 메뉴">
+      <a href="#menu">메뉴</a>
+      <a href="#story">원두 이야기</a>
+      <a href="#space">공간</a>
+      <a href="#visit">오시는 길</a>
+    </nav>
+    <a class="btn btn-terra btn-sm" href="#catering">단체·케이터링 문의</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">☕ 매주 화요일, 직접 볶는 스페셜티</span>
+        <h1>창문으로 들어온 햇살만큼<br>따뜻한 <span>커피 한 잔</span>.</h1>
+        <p>구미 인동 골목, 8평 남짓한 로스터리입니다. 매주 화요일 5kg씩 볶는 원두와 그날 아침 구운 사워도우, 계절 과일로 만든 디저트를 준비해 둡니다.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#menu">시그니처 메뉴 보기</a>
+          <a class="btn btn-line" href="#catering">케이터링 상담</a>
+        </div>
+        <div class="signature-row">
+          <div><b>매주 화</b>로스팅 데이</div>
+          <div><b>AM 08:00</b>오픈 · 브런치</div>
+          <div><b>4.9</b>네이버 플레이스</div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="photo-card">
+          <svg viewBox="0 0 520 560" role="img" aria-label="커피잔과 원두를 표현한 일러스트">
+            <defs>
+              <linearGradient id="bgwarm" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#fbeada"/><stop offset="1" stop-color="#e8c7a3"/>
+              </linearGradient>
+              <linearGradient id="coffee" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#6b4530"/><stop offset="1" stop-color="#3a2116"/>
+              </linearGradient>
+              <linearGradient id="cupG" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#fffdf9"/><stop offset="1" stop-color="#efdcc6"/>
+              </linearGradient>
+            </defs>
+            <rect width="520" height="560" fill="url(#bgwarm)"/>
+            <circle cx="120" cy="120" r="78" fill="#fff3e2" opacity=".55"/>
+            <circle cx="430" cy="300" r="54" fill="#d9ae82" opacity=".35"/>
+            <!-- sunlight -->
+            <g opacity=".5">
+              <path d="M330 0l120 0-70 300z" fill="#fff7ea"/>
+              <path d="M420 0l70 0-40 250z" fill="#fff7ea" opacity=".7"/>
+            </g>
+            <!-- steam -->
+            <g stroke="#fff6e8" stroke-width="6" stroke-linecap="round" fill="none" opacity=".85">
+              <path d="M232 160c-14-18 14-28 0-46s14-26 0-44"/>
+              <path d="M282 150c-14-18 14-28 0-46s14-26 0-44" opacity=".7"/>
+            </g>
+            <!-- saucer -->
+            <ellipse cx="262" cy="452" rx="150" ry="26" fill="#c99a70" opacity=".35"/>
+            <ellipse cx="262" cy="444" rx="138" ry="22" fill="url(#cupG)"/>
+            <!-- cup -->
+            <path d="M164 296h196l-16 118a40 40 0 0 1-40 34h-84a40 40 0 0 1-40-34z" fill="url(#cupG)"/>
+            <ellipse cx="262" cy="296" rx="98" ry="26" fill="#f6e8d6"/>
+            <ellipse cx="262" cy="296" rx="88" ry="21" fill="url(#coffee)"/>
+            <ellipse cx="238" cy="292" rx="34" ry="9" fill="#8a5c3e" opacity=".55"/>
+            <!-- handle -->
+            <path d="M358 318c46-6 58 26 46 52-8 18-30 26-50 22" fill="none" stroke="#f2e1cb" stroke-width="16" stroke-linecap="round"/>
+            <!-- latte art -->
+            <path d="M262 282c-10 10-26 2-18-10 7-11 22-10 18 3 4-13 19-14 26-3 8 12-8 20-18 10z" fill="#f7ead8" opacity=".95"/>
+            <!-- beans -->
+            <g fill="#4a2c1d">
+              <ellipse cx="112" cy="430" rx="19" ry="26" transform="rotate(-24 112 430)"/>
+              <ellipse cx="146" cy="472" rx="16" ry="22" transform="rotate(18 146 472)"/>
+              <ellipse cx="392" cy="452" rx="18" ry="24" transform="rotate(28 392 452)"/>
+            </g>
+            <g stroke="#c99a70" stroke-width="2" fill="none" opacity=".8">
+              <path d="M100 416c10 12 14 30 12 46"/>
+              <path d="M140 458c-8 10-8 24-4 34"/>
+              <path d="M382 432c8 12 10 28 6 42"/>
+            </g>
+          </svg>
+        </div>
+        <div class="stamp" aria-hidden="true">FRESHLY<br>ROASTED<br>TUESDAY</div>
+        <div class="note">
+          <b>오늘의 원두</b>
+          <span>에티오피아 구지 · 자몽과 꿀</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="track">
+      <span>HAND DRIP</span><span>DAILY BAKING</span><span>SINGLE ORIGIN</span><span>SEASONAL DESSERT</span><span>DOG FRIENDLY</span>
+      <span>HAND DRIP</span><span>DAILY BAKING</span><span>SINGLE ORIGIN</span><span>SEASONAL DESSERT</span><span>DOG FRIENDLY</span>
+    </div>
+  </div>
+
+  <section id="menu">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Signature Menu</span>
+        <h2>겨울에 가장 먼저<br>찾게 되는 네 잔</h2>
+        <p>원두는 매주 화요일 로스팅하고, 디저트는 매일 아침 7시에 굽습니다. 메뉴는 계절 과일에 맞춰 한 달에 한 번 바뀝니다.</p>
+      </div>
+      <div class="menu-grid">
+        <article class="m-card reveal">
+          <div class="m-art">
+            <svg viewBox="0 0 200 150" aria-hidden="true">
+              <rect width="200" height="150" fill="#f7e4cd"/>
+              <circle cx="150" cy="34" r="26" fill="#f0cda7" opacity=".7"/>
+              <path d="M70 92h60l-6 30a16 16 0 0 1-16 14h-16a16 16 0 0 1-16-14z" fill="#fffdf8"/>
+              <ellipse cx="100" cy="92" rx="30" ry="9" fill="#f3e2cf"/>
+              <ellipse cx="100" cy="92" rx="26" ry="7" fill="#e3c8a8"/>
+              <path d="M100 84c-6 6-15 1-10-6 4-6 12-5 10 2 2-7 11-8 15-2 5 7-5 12-15 4z" fill="#b98a5f"/>
+              <path d="M128 96c16-4 22 8 16 18-4 7-12 9-19 7" fill="none" stroke="#f6e7d4" stroke-width="7" stroke-linecap="round"/>
+              <path d="M78 66c-6-8 6-12 0-20" stroke="#fffaf1" stroke-width="4" stroke-linecap="round" fill="none" opacity=".9"/>
+            </svg>
+          </div>
+          <div class="m-body">
+            <div class="top"><h3>아인슈페너</h3><span class="won">6,500</span></div>
+            <p>차갑게 내린 콜드브루 위에 달걀 흰자 크림을 두툼하게. 숟가락으로 떠 먹는 커피.</p>
+            <span class="tag">시그니처 · BEST</span>
+          </div>
+        </article>
+
+        <article class="m-card reveal">
+          <div class="m-art">
+            <svg viewBox="0 0 200 150" aria-hidden="true">
+              <rect width="200" height="150" fill="#f4e5d2"/>
+              <circle cx="46" cy="110" r="30" fill="#ecd2b2" opacity=".6"/>
+              <path d="M72 58h56l-4 58a14 14 0 0 1-14 13H90a14 14 0 0 1-14-13z" fill="#fffdf8"/>
+              <ellipse cx="100" cy="58" rx="28" ry="8" fill="#f0decb"/>
+              <ellipse cx="100" cy="58" rx="24" ry="6" fill="#8f7a63"/>
+              <circle cx="94" cy="55" r="1.6" fill="#3b2418"/><circle cx="104" cy="59" r="1.4" fill="#3b2418"/><circle cx="108" cy="54" r="1.2" fill="#3b2418"/>
+              <path d="M128 66c15-3 20 8 15 17-4 6-11 8-17 6" fill="none" stroke="#f6e7d4" stroke-width="7" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="m-body">
+            <div class="top"><h3>흑임자 크림 라떼</h3><span class="won">6,800</span></div>
+            <p>국산 흑임자를 직접 볶아 갈아 넣은 겨울 한정 라떼. 고소함이 오래 남습니다.</p>
+            <span class="tag">겨울 한정</span>
+          </div>
+        </article>
+
+        <article class="m-card reveal">
+          <div class="m-art">
+            <svg viewBox="0 0 200 150" aria-hidden="true">
+              <rect width="200" height="150" fill="#f6e7d0"/>
+              <path d="M40 118h120" stroke="#d9b68d" stroke-width="6" stroke-linecap="round"/>
+              <path d="M62 118c0-26 16-44 38-44s38 18 38 44z" fill="#c98a4e"/>
+              <path d="M70 108c0-18 13-30 30-30s30 12 30 30z" fill="#e3b276"/>
+              <g fill="#8f5a2e"><circle cx="84" cy="98" r="3"/><circle cx="104" cy="92" r="2.6"/><circle cx="118" cy="102" r="2.4"/><circle cx="94" cy="106" r="2"/></g>
+              <path d="M148 62l8 14-16 4z" fill="#7fa06a"/>
+            </svg>
+          </div>
+          <div class="m-body">
+            <div class="top"><h3>무화과 사워도우</h3><span class="won">5,800</span></div>
+            <p>48시간 저온 숙성 반죽에 무화과와 호두. 겉은 바삭하고 속은 촉촉한 통밀 사워도우.</p>
+            <span class="tag">당일 아침 굽기</span>
+          </div>
+        </article>
+
+        <article class="m-card reveal">
+          <div class="m-art">
+            <svg viewBox="0 0 200 150" aria-hidden="true">
+              <rect width="200" height="150" fill="#f8ead6"/>
+              <ellipse cx="100" cy="116" rx="54" ry="9" fill="#dcbb96" opacity=".55"/>
+              <path d="M58 116v-24c0-4 3-7 7-7h70c4 0 7 3 7 7v24z" fill="#e9c69c"/>
+              <path d="M62 86c0-12 16-20 38-20s38 8 38 20z" fill="#f3d6a8"/>
+              <path d="M62 86c0-12 16-20 38-20s38 8 38 20z" fill="none" stroke="#c9945c" stroke-width="2"/>
+              <circle cx="100" cy="78" r="4" fill="#b4552f"/>
+              <path d="M74 96c8 6 18 8 26 8s18-2 26-8" stroke="#d8ab78" stroke-width="2" fill="none" opacity=".8"/>
+            </svg>
+          </div>
+          <div class="m-body">
+            <div class="top"><h3>바스크 치즈케이크</h3><span class="won">7,000</span></div>
+            <p>겉면을 진하게 태워 구운 치즈케이크. 진한 콜드브루와 가장 잘 어울립니다.</p>
+            <span class="tag">페이스트리</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="story" id="story">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Our Coffee</span>
+        <h2>다섯 킬로, 매주 화요일</h2>
+        <p>대량으로 볶으면 편하지만, 그러면 향이 금방 떠납니다. 온기는 한 주에 다 팔릴 만큼만 볶고, 봉투에 로스팅 날짜를 적어 드립니다.</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><span class="no">STEP 01</span><h4>산지에서 고르기</h4><p>에티오피아·콜롬비아 소농가의 마이크로랏을 직수입합니다. 컵핑 점수 86점 이상만 들입니다.</p></div>
+        <div class="step reveal"><span class="no">STEP 02</span><h4>매주 화요일 로스팅</h4><p>5kg 소형 로스터로 프로파일을 잡습니다. 산미가 살아 있는 미디엄 라이트.</p></div>
+        <div class="step reveal"><span class="no">STEP 03</span><h4>3일 뒤가 가장 맛있게</h4><p>디개싱이 끝나는 3~14일 사이가 마시기 좋은 때입니다. 날짜를 보고 골라 드세요.</p></div>
+      </div>
+      <div class="story-foot">
+        <blockquote class="story-quote reveal">“커피는 결국 <span>사람과 사람 사이의 온도</span>라고 생각합니다. 오늘 누구와 어떤 얘기를 나누셨는지 물어보는 카페가 되고 싶어요.”<div style="font-family:'Pretendard Variable',sans-serif;font-size:12.5px;color:#a88f7c;margin-top:16px;letter-spacing:.02em">— 온기 로스터리 대표 · 바리스타 김온</div></blockquote>
+        <div class="bag-card reveal">
+          <h5>원두 200g · 테이크아웃</h5>
+          <ul>
+            <li><b>에티오피아 구지</b><span>20,000원 · 자몽, 꿀</span></li>
+            <li><b>콜롬비아 우일라</b><span>18,000원 · 카라멜, 사과</span></li>
+            <li><b>온기 블렌드</b><span>16,000원 · 초콜릿, 견과</span></li>
+            <li><b>분쇄 서비스</b><span>무료 · 핸드드립/에스프레소</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="space">
+    <div class="wrap space-grid">
+      <div class="mosaic reveal">
+        <div class="tile tall">
+          <svg viewBox="0 0 320 380" role="img" aria-label="카페 내부를 표현한 일러스트">
+            <rect width="320" height="380" fill="#f1e0c9"/>
+            <rect x="0" y="250" width="320" height="130" fill="#e0c8a9"/>
+            <rect x="26" y="40" width="128" height="150" rx="6" fill="#fdf6e8"/>
+            <g stroke="#c99a70" stroke-width="3"><path d="M90 40v150M26 115h128"/></g>
+            <path d="M120 40l34-26 34 26z" fill="#fdf6e8" opacity=".7"/>
+            <g fill="#c99a70" opacity=".5"><circle cx="60" cy="78" r="3"/><circle cx="70" cy="86" r="2"/><circle cx="120" cy="140" r="3"/><circle cx="134" cy="150" r="2"/></g>
+            <rect x="190" y="196" width="104" height="10" rx="5" fill="#8a5a3b"/>
+            <rect x="196" y="206" width="92" height="6" fill="#b8845c"/>
+            <g fill="#fdf6e8"><rect x="206" y="176" width="20" height="20" rx="4"/><rect x="238" y="180" width="18" height="16" rx="4"/></g>
+            <path d="M150 210h34l-2 26h-30z" fill="#6b4529" opacity=".85"/>
+            <circle cx="167" cy="198" r="9" fill="#8f6a4a"/>
+            <rect x="44" y="286" width="112" height="48" rx="8" fill="#b8845c"/>
+            <rect x="56" y="270" width="34" height="18" rx="4" fill="#fdf6e8" opacity=".9"/>
+            <rect x="98" y="272" width="26" height="16" rx="4" fill="#f5c6a0" opacity=".9"/>
+            <path d="M0 268h320" stroke="#c99a70" stroke-width="4"/>
+          </svg>
+        </div>
+        <div class="tile">
+          <svg viewBox="0 0 220 180" role="img" aria-label="원두 봉투 일러스트">
+            <rect width="220" height="180" fill="#f6e6d1"/>
+            <rect x="58" y="40" width="104" height="112" rx="8" fill="#4a2c1d"/>
+            <rect x="58" y="40" width="104" height="26" rx="8" fill="#5c3a26"/>
+            <text x="110" y="98" text-anchor="middle" font-family="Georgia,serif" font-size="15" fill="#e8cfa9">ONGI</text>
+            <text x="110" y="116" text-anchor="middle" font-family="Pretendard,sans-serif" font-size="7" letter-spacing="2" fill="#b9946a">ROASTERY</text>
+            <circle cx="110" cy="136" r="7" fill="none" stroke="#b9946a" stroke-width="1.4"/>
+          </svg>
+        </div>
+        <div class="tile">
+          <svg viewBox="0 0 220 180" role="img" aria-label="빵과 커피 일러스트">
+            <rect width="220" height="180" fill="#efdcc4"/>
+            <path d="M30 140h160" stroke="#c99a70" stroke-width="5" stroke-linecap="round"/>
+            <path d="M52 140c0-24 16-40 40-40s40 16 40 40z" fill="#c98a4e"/>
+            <g stroke="#e8bb86" stroke-width="2.4" fill="none"><path d="M74 122c6-6 16-8 24-4"/><path d="M84 132c6-5 14-6 20-3"/></g>
+            <path d="M148 126h26l-3 14h-20z" fill="#fffdf8"/>
+            <path d="M174 130c8-2 11 4 8 9-2 4-6 5-9 4" fill="none" stroke="#f6e7d4" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+      <div class="reveal">
+        <span class="kicker">Our Space</span>
+        <h2 style="margin-top:12px">혼자 와도 편안한<br>여덟 개의 자리</h2>
+        <ul class="feat-list">
+          <li><span class="ic" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#c4663f" stroke-width="2"><path d="M4 17V9a2 2 0 012-2h8a2 2 0 012 2v8"/><path d="M16 11h2a2.5 2.5 0 010 5h-2"/><path d="M3 20h18"/></svg></span><div><b>로스터리 옆 좌석</b>볶는 냄새와 소리를 가까이에서. 원두 상태를 물어보시면 바로 설명해 드립니다.</div></li>
+          <li><span class="ic" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#c4663f" stroke-width="2"><path d="M4 6h16v12H4z"/><path d="M9 18v2M15 18v2"/></svg></span><div><b>노트북·콘센트 자리</b>창가 2인석에 콘센트와 무료 와이파이. 2시간까지 편하게 쓰실 수 있어요.</div></li>
+          <li><span class="ic" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#c4663f" stroke-width="2"><path d="M12 20s-7-4.4-7-9a4 4 0 017-2.6A4 4 0 0119 11c0 4.6-7 9-7 9z"/></svg></span><div><b>반려견 동반</b>야외 테라스 3석은 목줄과 배변패드 지참 시 함께 앉으실 수 있습니다.</div></li>
+          <li><span class="ic" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#c4663f" stroke-width="2"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2" stroke-linecap="round"/></svg></span><div><b>매일 아침 7시 베이킹</b>사워도우·스콘·쿠키를 그날 다 구워 냅니다. 오후에는 품절될 수 있어요.</div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="quotes">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Guest Book</span>
+        <h2>손님들이 남긴 온기</h2>
+      </div>
+      <div class="q-grid">
+        <article class="q reveal"><div class="mark" aria-hidden="true">“</div><p>아인슈페너 크림이 진짜 두툼해요. 커피 위에 디저트를 얹어 먹는 기분. 창가 자리에서 두 시간을 그냥 앉아 있었습니다.</p><div class="who">김*영 · 네이버 리뷰</div></article>
+        <article class="q reveal"><div class="mark" aria-hidden="true">“</div><p>무화과 사워도우가 그날 다 팔려서 다음 날 아침 일찍 갔어요. 기다린 보람이 있는 빵. 원두도 봉투에 날짜를 적어 주셔서 좋았습니다.</p><div class="who">이*진 · 인스타그램</div></article>
+        <article class="q reveal"><div class="mark" aria-hidden="true">“</div><p>회사 워크숍 케이터링으로 30인분 주문했는데 시간 맞춰 포장해 주시고 라벨도 붙여 주셔서 감동했어요. 다시 주문합니다.</p><div class="who">박*호 · 단체 주문</div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Visit Us</span>
+        <h2>영업시간과 오시는 길</h2>
+        <p>주차는 골목 공영주차장(도보 2분)을 이용해 주세요. 1시간 무료입니다.</p>
+      </div>
+      <div class="visit-grid">
+        <div class="card reveal">
+          <h3>영업시간</h3>
+          <p class="sub">2026년 12월 · 공휴일은 인스타그램 공지</p>
+          <ul class="hours">
+            <li><span>월 – 금</span><b>08:00 – 21:00</b></li>
+            <li><span>토 – 일</span><b>09:00 – 21:00</b></li>
+            <li><span>라스트 오더</span><b>20:30</b></li>
+            <li><span>로스팅 데이</span><b class="now">매주 화요일 14:00</b></li>
+            <li><span>휴무</span><b>설·추석 당일</b></li>
+          </ul>
+          <p style="font-size:12.5px;color:#a68b77;margin:16px 0 0">* 12월 24–25일은 브런치 메뉴만 운영합니다.</p>
+        </div>
+        <div class="card reveal">
+          <h3>오시는 길</h3>
+          <p class="sub">구미 인동 중앙시장 옆 골목</p>
+          <ul class="info-lines">
+            <li><b>ADDR</b><span>경북 구미시 인동중앙로 27, 1층</span></li>
+            <li><b>TEL</b><span>054-000-0000 (포장 주문 환영)</span></li>
+            <li><b>BUS</b><span>인동사거리 하차 도보 3분 · 12, 27, 88번</span></li>
+            <li><b>PARK</b><span>인동 공영주차장 1시간 무료</span></li>
+          </ul>
+          <div class="map" aria-label="약도 (데모 이미지)">
+            <svg viewBox="0 0 420 200" aria-hidden="true">
+              <rect width="420" height="200" fill="#efe3d0"/>
+              <g stroke="#fffdf8" stroke-width="16" stroke-linecap="round"><path d="M-10 74h440"/><path d="M-10 146h440"/><path d="M120 -10v220"/><path d="M300 -10v220"/></g>
+              <g fill="#ddc9ab"><rect x="140" y="10" width="60" height="44" rx="5"/><rect x="330" y="92" width="60" height="36" rx="5"/><rect x="20" y="96" width="70" height="34" rx="5"/></g>
+              <g fill="#cbb494"><rect x="140" y="92" width="40" height="28" rx="4"/><rect x="200" y="156" width="70" height="30" rx="4"/></g>
+              <text x="16" y="66" font-family="Pretendard,sans-serif" font-size="9" fill="#a68b77">인동중앙로</text>
+            </svg>
+            <div class="pin"><span>온기 로스터리</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="catering" id="catering">
+    <div class="wrap cat-grid">
+      <div class="reveal">
+        <span class="kicker">Catering</span>
+        <h2 style="margin-top:12px">단체 커피·베이커리<br>케이터링 문의</h2>
+        <p style="color:#7b6152;font-size:15px;margin:16px 0 0">워크숍, 세미나, 돌잔치, 매장 오픈. 10인분부터 맞춤 포장해 드립니다. 최소 3일 전에 문의해 주세요.</p>
+        <ul class="cat-points">
+          <li>드립백 + 스콘 세트 (10인분부터)</li>
+          <li>텀블러·라벨에 회사 로고 인쇄 가능</li>
+          <li>구미 시내 배달비 무료 (10만원 이상)</li>
+          <li>견적서·영수증 발행 가능</li>
+        </ul>
+      </div>
+      <div class="form-card reveal">
+        <form id="catForm" novalidate>
+          <div class="row2">
+            <div class="field">
+              <label for="n-name">담당자 성함 <span class="req">*</span></label>
+              <input id="n-name" name="name" type="text" placeholder="홍길동" required autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="n-phone">연락처 <span class="req">*</span></label>
+              <input id="n-phone" name="phone" type="tel" placeholder="010-0000-0000" required autocomplete="tel" inputmode="tel">
+            </div>
+          </div>
+          <div class="row2">
+            <div class="field">
+              <label for="n-people">예상 인원</label>
+              <select id="n-people" name="people">
+                <option>10–20명</option><option>20–50명</option><option>50–100명</option><option>100명 이상</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="n-date">희망 날짜</label>
+              <input id="n-date" name="date" type="text" placeholder="예) 12월 20일 오전">
+            </div>
+          </div>
+          <div class="field">
+            <label for="n-type">요청 사항</label>
+            <select id="n-type" name="type">
+              <option>드립백 + 스콘 세트</option>
+              <option>대용량 커피(텀블러) + 베이커리</option>
+              <option>케이크·디저트 단체 주문</option>
+              <option>상담 후 결정</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="n-msg">내용</label>
+            <textarea id="n-msg" name="message" placeholder="장소, 예산, 디자인 요청 등을 적어주세요."></textarea>
+          </div>
+          <label class="checks">
+            <input type="checkbox" name="agree" required>
+            <span>개인정보 수집·이용에 동의합니다. (견적 상담 목적, 3개월 후 파기)</span>
+          </label>
+          <button class="btn btn-terra" type="submit" style="width:100%">케이터링 문의 보내기</button>
+          <p class="note-line">포트폴리오 데모입니다. 실제 전송되지 않습니다.</p>
+        </form>
+        <div class="success" id="catSuccess" role="status">
+          <div class="cup" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#c4663f" stroke-width="2"><path d="M4 9h11v6a4 4 0 01-4 4H8a4 4 0 01-4-4z"/><path d="M15 11h2a2.5 2.5 0 010 5h-2"/><path d="M6 5c0-1 1-1.6 1-2.6"/></svg></div>
+          <h4>문의가 접수되었습니다</h4>
+          <p>영업일 기준 1일 안에 견적과 함께 연락드립니다.<br>(데모 화면입니다)</p>
+          <button class="btn btn-line btn-sm" type="button" id="catReset">다시 작성하기</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="nm">온기 로스터리<small>ONGI ROASTERY · SINCE 2019</small></div>
+      <p style="margin:12px 0 0;line-height:1.9;font-size:12.5px">경북 구미시 인동중앙로 27, 1층<br>08:00–21:00 · 매주 화요일 로스팅</p>
+    </div>
+    <nav aria-label="바로가기">
+      <a href="#menu">시그니처 메뉴</a>
+      <a href="#story">원두 이야기</a>
+      <a href="#visit">오시는 길</a>
+      <a href="../index.html">← 포트폴리오</a>
+    </nav>
+    <p class="demo">본 페이지는 웹사이트 제작 포트폴리오용 데모입니다. 실제 사업장이 아니며, 표시된 정보·메뉴·가격은 예시입니다. © 2026 ONGI ROASTERY (demo).</p>
+  </div>
+</footer>
+
+<div class="mobile-cta">
+  <a class="btn btn-line" href="#visit">오시는 길</a>
+  <a class="btn btn-terra" href="#catering">케이터링 문의</a>
+</div>
+
+<script>
+  const io = new IntersectionObserver(entries=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  },{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+  const form = document.getElementById('catForm');
+  form.addEventListener('submit', ev=>{
+    ev.preventDefault();
+    let ok = true;
+    form.querySelectorAll('[required]').forEach(el=>{
+      if(el.type==='checkbox' ? !el.checked : !el.value.trim()){ ok=false; el.style.borderColor='#d98070'; el.addEventListener('input',()=>{el.style.borderColor='';},{once:true}); }
+    });
+    if(!ok) return;
+    form.style.display='none';
+    document.getElementById('catSuccess').classList.add('show');
+  });
+  document.getElementById('catReset').addEventListener('click',()=>{
+    form.reset(); form.style.display=''; document.getElementById('catSuccess').classList.remove('show');
+  });
+</script>
+</body>
+</html>
