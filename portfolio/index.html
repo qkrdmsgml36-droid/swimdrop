@@ -24,7 +24,8 @@
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
-  body{margin:0;background:var(--paper);color:var(--ink);
+  body{
+    word-break:keep-all;overflow-wrap:break-word;margin:0;background:var(--paper);color:var(--ink);
     font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
     line-height:1.7;-webkit-font-smoothing:antialiased}
   a{color:inherit;text-decoration:none}
@@ -77,6 +78,7 @@
   .mini .bar i{width:4px;height:4px;border-radius:50%;background:#c9c5bd}
   .mini .body{height:calc(100% - 16px)}
   .mini .body svg{width:100%;height:100%}
+  @media (max-width:520px){.hero h1{font-size:29px}}
   @media (max-width:940px){.hero{padding:44px 0 44px}.hero-grid{grid-template-columns:1fr;gap:36px}.stack{height:300px}.hero-visual{order:-1}}
 
   /* work */
