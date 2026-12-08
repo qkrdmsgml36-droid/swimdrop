@@ -19,6 +19,20 @@ f.src = src;
 window.scrollFrame = (y) => { f.contentWindow.scrollTo(0,y); return f.contentWindow.scrollY; };
 window.docHeight = () => f.contentDocument.documentElement.scrollHeight;
 window.snap = () => ({w, h, doc: window.docHeight(), y: f.contentWindow.scrollY});
+window.goto = (y, ms) => new Promise(res => {
+  const max = window.docHeight() - h;
+  const target = Math.max(0, Math.min(y, max));
+  f.contentWindow.scrollTo(0, target);
+  setTimeout(() => res(window.snap()), ms || 900);
+});
+f.addEventListener('load', () => {
+  if (p.get('nosticky')) {
+    const st = f.contentDocument.createElement('style');
+    st.textContent = 'header.site{position:absolute !important}';
+    f.contentDocument.head.appendChild(st);
+  }
+  window.loaded = true;
+});
 window.ready = true;
 </script>
 </body></html>
